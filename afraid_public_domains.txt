@@ -1938,14 +1938,12 @@ itsnotrocket.co.uk
 itsourceccs.com
 ittqc.com
 itworldtraders.com.np
-itzzm.com
 iwantthisjunk.com
 iziliang.com
 izlet.com.ar
 j1.com.tr
 j2kgarage.com
 j34n.net
-j82.org
 jaarreaza.org.ve
 jackietian.com
 jackng.net
@@ -2797,7 +2795,6 @@ nokedli.org
 nondestructivetesting.ca
 noordware.com
 nordbrandt.se
-northamericanlockandsafe.com
 northbangkokfc.com
 northbkkfc.com
 northernwaters.com.np
@@ -3301,6 +3298,7 @@ restonrepair.com
 retaliate.co.uk
 retroolympics.com
 reyesruiz.cl
+rezn.ru
 rheinfathia.com
 rhiz0.me
 rhodec.rocks
