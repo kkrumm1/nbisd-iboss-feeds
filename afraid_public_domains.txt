@@ -1543,7 +1543,6 @@ giswebservice.com
 gitadhakal.com.np
 giuras.cl
 giuras.org
-gktbandung.web.id
 gku-gazk.ru
 glasner.cl
 glej.name
@@ -2029,7 +2028,6 @@ juodaanviinaa.fi
 jurematoz.com
 juristas.com.ve
 jusiak.net
-justizwillkuer.ch
 justminers.com
 jwmarriott.net.ve
 jyotsnapandey.com.np
@@ -2430,7 +2428,6 @@ mashen.biz
 masiukiewicz.pl
 masnou.ws
 masonic-lodge.ca
-masplene.com
 mastercs16.com
 materiales-electricos.com.ar
 materialeselectricos.com.ar
@@ -2627,7 +2624,6 @@ mtomtech.co.kr
 mudchute.com
 muex.su
 muguro.com
-mukeshbasnet.com.np
 mukk.info
 multicop.com.ar
 mumbaibikinis.com
@@ -3054,9 +3050,6 @@ polatoglumimarlik.com
 polimont.com.br
 poliv.kg
 pololabrau.com.ar
-polytama.co.id
-polytama.com
-polytamapropindo.com
 ponyhost.xyz
 poo.li
 poolpo.cl
@@ -3843,7 +3836,6 @@ synoserver.com
 syscodeinformatica.com.ar
 sysdatanet.ro
 sysdsolutions.com
-sysinfo.ro
 szendebrassai.com
 szerelo9.hu
 t411.me
@@ -3932,7 +3924,6 @@ thechillistip.com
 thecolemans.xyz
 thecorporationofthings.com
 thedesktop.com
-thefilmdatabase.com
 thefrickes.net
 thegiblins.com
 theharrispad.com
