@@ -1249,7 +1249,6 @@ apidir.com
 apl-algo.com
 aplicador.cl
 aplicatieanunturi.ro
-apltech.info
 aplusdentalnj.com
 apocalypto.org.uk
 apogeeoi.com
@@ -10329,6 +10328,7 @@ laboratoriovetue.com.ar
 labranzaconsultores.cl
 labsaya.com
 labsi.ar
+laburi.es
 labuschagne.co.za
 lacasadelfungo.com
 laciudadcomotexto.cl
@@ -18941,6 +18941,7 @@ ttyemupt.com
 tu-dresden.net
 tuapel.com.ar
 tucajadeahorros.com
+tuchkovo.ru
 tudormihaiservsrl.ro
 tuev-nord.hk
 tuevnord.hk
@@ -20383,6 +20384,7 @@ xtriva.com.au
 xtrlarge.com
 xuchenart.com
 xuctoo.com
+xulv.dk
 xuxiaobo.com
 xwaretech.info
 xwaretech.net
