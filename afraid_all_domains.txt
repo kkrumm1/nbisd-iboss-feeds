@@ -8752,7 +8752,6 @@ infinisa.com
 infinitygroup.com.ar
 infinityon.com
 infis.net.ru
-info.gf
 info42.cc
 infoaduana.cl
 infocalypse.org
@@ -14588,6 +14587,8 @@ programbits.com
 proia.cl
 proinfirmis-mitenand.ch
 project-mind.info
+project25.space
+project25.xyz
 projectdata.ch
 projectdev.net
 projectworksgroup.com
