@@ -17813,7 +17813,6 @@ swiss-alpine.ro
 swiss-scenery.com
 swiss.cl
 swisscode.ch
-swissflowpro.ch
 swissimpressions.ch
 swisskomm.ch
 swit-eu.com
@@ -17991,6 +17990,7 @@ tapc.tw
 tapclub.com
 tapir.com.ar
 tar-xvf.com
+tar.nz
 tarafdar.net
 tarama.jp
 taramagar.com.np
@@ -20690,7 +20690,6 @@ zmengames.com
 zmurk.com
 znajdzprzodka.pl
 zodaho.co.uk
-zoho.to
 zoi.sk
 zoinkh.io
 zoji.com
