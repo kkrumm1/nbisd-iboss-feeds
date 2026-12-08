@@ -27,6 +27,7 @@
 0xee.eu
 100-p.ru
 100003.xyz
+100040.xyz
 1000doors.com
 1000pizzas.com
 1000views.com
@@ -1800,7 +1801,6 @@ az61.ru
 azadar.in
 azam.dj
 azarmassu.cl
-azarus.ch
 azeroth-wow.com
 azfinechemicals.com.mx
 azizkovich.nom.za
@@ -4250,7 +4250,6 @@ ctcraft.com
 cthchile.com
 cthulhu.li
 ctieftin.ro
-ctltrade.hk
 ctotw.tw
 ctrlalt-code.com
 ctrlbreak.ca
@@ -4965,7 +4964,6 @@ digitalmedicine.com.np
 digitalminds.com.ar
 digitalpostma.com
 digitalwimp.com
-digitdigit.com
 digitshuttle.com
 digiworld.cl
 dignitas.ro
@@ -6272,7 +6270,6 @@ factor-x.net
 factorsolar.cl
 factory2u.biz
 factseagull.net
-facvaluri.ro
 fafas.in
 fafas.lt
 fagall.de
@@ -7018,7 +7015,6 @@ gandurlogistics.com
 ganeshmukhiya.com.np
 gangashrestha.com.np
 gaoxineducation.com
-garagedejan.ch
 garagenastasi.ch
 garagepig.com
 garama.es
@@ -8009,6 +8005,7 @@ hejsna.com
 heladostinas.com
 heliaed.ee
 helicoach.ch
+helicoaching.ch
 heliumcola.com
 hellasinside.com
 hellyer.info
@@ -8659,6 +8656,7 @@ imobiliariasdopovo.com.br
 imode.jp
 imolesworth.info
 imoveispinho.com.br
+impactfagaras.ro
 impactgaming.com
 imparadies.com
 imperiocd.com.ar
@@ -8963,7 +8961,6 @@ ipkinfo.one.pl
 iplanet.am
 iplawyers.hk
 iplaycafe.com
-iplivecam.com
 ipllama.com
 iprellc.com
 iprogreso.cl
@@ -9024,6 +9021,7 @@ ishevchenko.net
 ishopinafrica.com
 ishwor-shrestha.com.np
 isid.hk
+isidis.ru
 isigonis.gr
 isitdownforyou.com
 isitloadedyet.com
@@ -10509,7 +10507,6 @@ leadmas.ro
 leadpro.net
 leadseminars.com
 leaf.cl
-leagueninjas.com
 leaguetech.com.my
 leameister.ch
 leameister.com
@@ -11078,8 +11075,6 @@ macgeekforum.com
 macgregoremc.com
 machatech.com
 machhendrathapa.com.np
-machinae.io
-machinae.se
 maciu.net
 mackay.us
 mackay.ws
@@ -12862,6 +12857,7 @@ nextnetworks.com.ar
 nexum.se
 nexus-computing.com
 nexus-models.cl
+nexuscomputer.com.np
 nexusyouthsummit.com
 nexvoltepcbd.com
 nf-company.ru
@@ -15595,7 +15591,6 @@ romanbruderer.ch
 romanhaefeli.net
 romans1by1.com
 romanzo.ch
-romatv.xyz
 romeningh.pt
 romerofamily.xyz
 romppais.ca
