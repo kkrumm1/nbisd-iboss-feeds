@@ -444,6 +444,7 @@ bhandaridinesh.com.np
 bhandariupakar.com.np
 bhawaniniroula.com.np
 bhimupadhyaya.com.np
+bhjsalumni.com
 bhumitharu.com.np
 bibekshresth.com.np
 bibekstha.com.np
@@ -1988,6 +1989,7 @@ jimhearn.com
 jincheng.tw
 jlengineering.se
 jmghale.com.np
+jmmipequenomundo.com.ar
 jnrcs.org
 jnussbaum.com
 joandet.com.ar
@@ -2238,6 +2240,7 @@ lifepixeled.com
 lignotech.com.br
 lignotechbrasil.com.br
 lignotechbrazil.com.br
+ligowski.com
 likudliberal.org
 liliaboscan.com
 lilyspadd.com
@@ -2427,7 +2430,6 @@ mashen.biz
 masiukiewicz.pl
 masnou.ws
 masonic-lodge.ca
-masplene.com
 mastercs16.com
 materiales-electricos.com.ar
 materialeselectricos.com.ar
@@ -2725,7 +2727,6 @@ netmarket.gr
 netoteka.ru
 netrandom.com
 netseclabs.gr
-nettekks.com
 nettelcorp.com
 nettrek.ru
 network-xxiii.net
@@ -3269,7 +3270,6 @@ reldas.com.ar
 reliability.su
 rem-price.ru
 remont-tovar.ru
-remora-app.cl
 renaissance.net.ve
 renato-ordenes.cl
 reparatii-turbosuflante.eu
@@ -3566,8 +3566,6 @@ shoppingronden.se
 shor.ch
 showmyhomes.com
 shredsnow.com
-shredstreet.com
-shredsurf.com
 shreebassaakha.com.np
 shreedeeprayamajhi.com.np
 shreeramkoirala.com.np
@@ -3848,7 +3846,6 @@ tantrum.org
 taoism-dingshun.org
 tar.nz
 taramagar.com.np
-tars-ai.space
 tarud-ing.cl
 tatkanc.ru
 tatto.li
