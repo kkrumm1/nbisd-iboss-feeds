@@ -259,7 +259,6 @@ aptrc.tw
 apumies-jok.fi
 arawato.pro
 arayadhamma.or.id
-ardentgroveinvestments.com
 arghelothapa.com.np
 argusdenshi.com
 ariefcyber.com
@@ -478,7 +477,6 @@ biometrika.cl
 bioterra-jdf.cl
 bipinmaharjan.com.np
 biplavshrestha.com.np
-biquest.cl
 biranchipoudyal.com.np
 birchmeier.org
 birdriver.org
@@ -1423,6 +1421,7 @@ fredrikkivi.se
 fredtomegovaert.com
 fredvanryck.be
 free-mrp.com
+freedns.bearstool.com
 freedns.rocks
 freemrp.com
 freethebronx.com
@@ -1440,7 +1439,6 @@ frtala.sk
 fsounr.ru
 ftp.sh
 fu-good.tw
-fuckphillipthegerman.ru
 fuckwikia.com
 fullgraf.com.br
 fullsense.com.br
@@ -3138,7 +3136,6 @@ prosasmulheristas.com.br
 protelecon.com
 psychoticgerbil.com
 ptchat.net
-ptgrowthasia.com
 pualo.com
 pubradius.com
 puconparagliding.cl

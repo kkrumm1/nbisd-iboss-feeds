@@ -969,6 +969,7 @@ amener.gy
 amentrix.co.uk
 amentrix.com
 amfid.ch
+amgcobranza.com.mx
 amiausa.com
 amidorvet.ro
 amiga.ro
@@ -1855,7 +1856,6 @@ badallamsal.com.np
 badassblades.com
 badattitudepulling.com
 badbadleroybrown.net
-badbag.net
 badcereal.com.br
 badelk.fi
 badell.com
@@ -2343,7 +2343,6 @@ bipinaupadhaya.com.np
 bipinmaharjan.com.np
 bipinojha.com.np
 biplavshrestha.com.np
-biquest.cl
 biranchipoudyal.com.np
 birchmeier.org
 birchmeier.systems
@@ -4807,7 +4806,6 @@ desario.com.br
 desaulniers.net
 descansocorto.com
 deseret.co.za
-deseret.org.za
 deshevokupi.ru
 designaholic.com.mx
 designbrewz.com
@@ -6771,6 +6769,7 @@ free-mrp.com
 free-rooms.hk
 freebodyzone.com
 freebsd-br.org
+freedns.bearstool.com
 freedns.rocks
 freedom-tw.com
 freeedi.ch
@@ -6852,7 +6851,6 @@ fuchsargentina.com.ar
 fuckedyourmom.net
 fuckgender.com
 fuckitgo.com
-fuckphillipthegerman.ru
 fuckwikia.com
 fucofa.com.ar
 fuel5.com
@@ -12036,7 +12034,6 @@ mixzavod.ru
 mizfar.com
 mjfinancialservices.com
 mji.ro
-mjjimenezortodoncia.es
 mjones.co.uk
 mjsrestaurant.com
 mjzone.net
@@ -12668,6 +12665,7 @@ navigogroup.cl
 navrajacharya.com.np
 navtek.ro
 navyk.web.id
+nax.cl
 nayama.com.np
 nazari.org
 nazario.com.mx
@@ -12728,7 +12726,6 @@ nenadic.hr
 nenem.jp
 neoars.es
 neogate.com.br
-neoges.xyz
 neognomon.gr
 neokhan.org
 neolact.ar
@@ -16617,6 +16614,7 @@ shriekinggeeks.net
 shrishliquor.com.np
 shristykiran.com.np
 shrpnt.com
+shtorny.com
 shuangqitours.com.np
 shubhamgiri.com.np
 shubhammedia.com.np
