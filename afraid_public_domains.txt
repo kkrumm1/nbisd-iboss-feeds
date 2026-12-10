@@ -933,7 +933,6 @@ darvin.one.pl
 dasttech.com.ar
 dasy2k1.co.uk
 data-express.com.ar
-databots.co.uk
 databytes.org
 datacenter.ar
 datagrid.cl
@@ -977,6 +976,7 @@ deependrapangeni.com.np
 deez.nz
 defdc.com
 defender24hs.com.br
+defnecoskun.com
 degradingmcgill.ca
 degtyareff.ru
 deiwerchaleal.com

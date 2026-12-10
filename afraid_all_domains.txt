@@ -2575,7 +2575,6 @@ booth.moe
 boothmanracing.com
 booths.au
 booths.id.au
-bootstrappable.org
 boranda.ro
 boratex.com.ar
 bordensite.com
@@ -3208,6 +3207,7 @@ catnode.de
 catril.com
 catros.com
 caudelcargol.com
+caudillo.ar
 cause.vc
 causewayvenue.com
 caveatlector.eu
@@ -4507,7 +4507,6 @@ data-analytik.com
 data-express.com.ar
 data-politics.com
 data2chain.com
-databots.co.uk
 databytes.org
 databyts.com
 datacenter.ar
@@ -4697,6 +4696,7 @@ deezfn.com
 defdc.com
 defender24hs.com.br
 defichic-chocs.ca
+defnecoskun.com
 degesis.cl
 degesis.com
 deglucion.cl
@@ -8904,7 +8904,6 @@ inthepress.org
 inthi.cl
 inti.be
 intik.us
-intikus.com
 intinet.com.ar
 intothelightprod.com
 intprosys.net
@@ -10173,7 +10172,6 @@ kraytul.com
 krazycraig.com
 krea4u.cl
 kreativ-portal.com
-kreder.ar
 kredytlinia.pl
 kreider.org
 kreisrot.at
@@ -10687,7 +10685,6 @@ liliaboscan.com
 lilian.ro
 lilianagarciasosa.cl
 lilianaorsi.com.ar
-liliyawild.ru
 liljas.info
 lillalo.se
 lilylocpa.ca
@@ -12130,6 +12127,7 @@ mongoose.ee
 mongow.com
 monheit.org
 moni-llc.com
+monitorit.us
 monitorme.co.uk
 monitormyshop.com
 monitoryourinternet.com
@@ -19839,7 +19837,6 @@ wawan.web.id
 wawrzek.name
 wawuwe.at
 way.com.np
-wayhomeapp.org
 waylink.cn
 wayneabroue.nom.za
 waynefox.net
