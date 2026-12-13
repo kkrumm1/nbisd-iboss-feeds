@@ -21,7 +21,6 @@
 0x.no
 0x00000001.de
 0x0a.ru
-0x35a4e4f5.cc
 0x55.me
 0xdeadbeef.info
 0xe4.ru
@@ -1938,7 +1937,6 @@ bantown.com
 bapat.in
 bapat.org
 barabanov.net
-barabesta.is
 barajasmexico.com
 baranska.info
 baranyos.hu
@@ -3445,7 +3443,6 @@ chiesanuova.info
 childcarebookkeeper.com.au
 chilechips.cl
 chilemeats.cl
-chiletoons.cl
 chilikovi.com
 chillat.net
 chiloealdia.cl
@@ -4279,7 +4276,6 @@ cunigher.ro
 cunitza.ru
 cuntari.com.ar
 cupidate.de
-cuppycake26.me
 cupru.ro
 curbmackay.com.au
 curiousengineer.com
@@ -5820,7 +5816,6 @@ empresasroig.es
 empresastaylor.cl
 emprestimosconsignados.com.br
 emptech.com.au
-emtbiceland.is
 emulinx.ch
 emvideo.ru
 enav.com.ar
@@ -5965,6 +5960,7 @@ erofood.ro
 eroig.es
 eroleep.com
 eroman.com.ar
+eromaxe.com
 erotikload.at
 ershkus.ru
 ertha.org
@@ -6218,6 +6214,7 @@ extintoresaguila.cl
 extorted.biz
 extrabitter.com
 extramindcorp.com
+extraneousu.com
 extranet.one.pl
 extraquintanaroo.com
 extratechsolutions.com
@@ -6717,7 +6714,6 @@ fots.org.np
 fouracesonline.com
 fourdawgs.com
 fourhymns.com
-fourie.co.uk
 fourvirtues.net
 fowell.net
 fowlergo.org
@@ -7073,7 +7069,6 @@ gbzehn.net
 gccg.com.br
 gcgop.ru
 gchospital.com.np
-gclubtheone.com
 gcpservicios.cl
 gcranjit.com.np
 gcs.am
@@ -8938,7 +8933,6 @@ ip-lobanov.ru
 ip.md
 ipa.hk
 ipachuca.com
-ipark-tsj.ru
 ipayhalf.com
 ipbul.tk
 ipcasa.net
@@ -9119,6 +9113,7 @@ itworldtraders.com.np
 itzox.com
 iumc-dmitrov.ru
 iuzhen.com
+ivanmartin.es
 ivanmartin.info
 ivannazarov.com
 ivc.org.ar
@@ -10396,7 +10391,6 @@ larabeenet.org
 larakaras.com
 laramonti.com
 laras.id
-laravel.mx
 laredoote.ru
 lareduute.ru
 lareida.org
@@ -11878,7 +11872,6 @@ miguelarmas.ar
 miguelarmas.com.ar
 miguelcarrasco.net
 miguelcatalano.com.ar
-miguelrsilva.com
 mihaelafluieras.ro
 mihai.in
 mihaicaulea.ro
@@ -12473,7 +12466,6 @@ mygmail.co.za
 myhaccpplan.net
 myhomedns.net
 myhomenetwork.ca
-myhomerouter.com
 myhongkongnumber.com
 myhostedexchange.co.za
 myhosting.id
@@ -12729,7 +12721,6 @@ nepalsoftwarebazar.com.np
 nephton.org
 neralaiko.lt
 nerd4life.com
-nerdandfood.com
 nerdinator.net
 nerdybynature.ch
 nesfeder.net
@@ -13529,7 +13520,6 @@ osiadaczabogados.cl
 osilo.net
 osintsev.ru
 oskarenoksson.com
-oslj.net
 osloeft.net
 osobi.ro
 osom.is
@@ -15911,6 +15901,7 @@ samdev.net.np
 same2u.net
 samerin.com
 sametband.com.ar
+sametimetomorrow.net
 samikshabhattarai.com.np
 samikshyakattel.com.np
 saminvest.fi
@@ -18893,7 +18884,6 @@ ttyemupt.com
 tu-dresden.net
 tuapel.com.ar
 tucajadeahorros.com
-tuchkovo.ru
 tudormihaiservsrl.ro
 tuev-nord.hk
 tuevnord.hk
@@ -19490,7 +19480,6 @@ vincentv-v.com
 vincentvriends.be
 vincepanozzo.com
 vincisrl.com.ar
-vindavaktin.is
 vinita.ru
 vinnikov.su
 vinoniv.com
@@ -20426,7 +20415,6 @@ ymmv.info
 yo3bn.ro
 yo7jyl.ro
 yo8tff.ro
-yoanp.me
 yocreo.info
 yocto.ca
 yodetergente.cl
