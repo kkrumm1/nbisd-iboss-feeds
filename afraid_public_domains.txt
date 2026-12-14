@@ -1490,7 +1490,6 @@ geoffreid.ca
 gepsapets.com.ar
 geraldinemeira.com
 gerastar.ru
-gerenna.com
 gernialtd.com
 gert.li
 geslo.com.ar
@@ -1673,6 +1672,7 @@ hari.web.id
 hariduwadi.com.np
 hariharadhikari.com.np
 harkadarlami.com.np
+has-a-great.cv
 hasley.org
 hatumena.com
 hauganslekt.no
@@ -2241,7 +2241,6 @@ linville.net
 lipizzan-register.com
 lipizzanregistry.com
 litecsys.com
-litos.co.uk
 littlejaco.com
 littlesolmontessori.com
 liujiaje.com
@@ -2888,7 +2887,6 @@ pacl.us
 padamprasadpoudel.com.np
 padc.pt
 padilia.com.br
-pageparts.xyz
 pagostepeapulco.gob.mx
 pahalan.ru
 pajarolandia.com.ve
@@ -3328,7 +3326,6 @@ rotorootie.net
 rouselegal.com.au
 rove.cl
 royaltec.com.ar
-rpvelectrics.com.au
 rren.ch
 rsbmw.pl
 rude.li
