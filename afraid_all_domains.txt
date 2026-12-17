@@ -9706,7 +9706,6 @@ kasy-fiskalne-lodz.eu
 kaszonmuzeum.eu
 katamsojaya.com
 katan.ro
-kate.hr
 katec.ru
 katehantonphotography.com.au
 katerinakaras.com
@@ -10133,7 +10132,6 @@ kristjensphotography.com
 kristyandaaron.com
 kritee.com.np
 kritikumari.com.np
-krkadoni.com
 krl.com.np
 krmac.si
 kroah.net
@@ -10202,7 +10200,6 @@ kunglin.com
 kunkel-reisen.de
 kunstlauf.ch
 kup.ch
-kupek.hr
 kupivi.ru
 kupivp.ru
 kupka-rv.de
@@ -13034,7 +13031,6 @@ nova-labs.ch
 novacorp.com
 novais.eng.br
 novatechnical.ca
-novatechnical.net
 novay.one.pl
 noveduc.net
 novelday.com
@@ -13445,7 +13441,6 @@ orla.org.uk
 orlandopaoletta.com.ar
 orlovsistemas.es
 ormstonfamily.com
-ornishow.com
 orns.net
 oro-verde.ch
 orquestarealdexalapa.com.mx
@@ -14398,7 +14393,6 @@ premrajbanshi.com.np
 presenciatecnica.com.ar
 pressurezone.es
 prestamosorion.ar
-presude.hr
 pretor.es
 prettybirdserver.com
 preuatom.cl
@@ -14821,7 +14815,6 @@ radix-site.com
 radns.co.za
 radsone.us
 raduborza.ro
-raducenika.hr
 radulov.net
 raduvaduva.ro
 radwork.pt
@@ -16441,7 +16434,6 @@ shaulsails.com
 shawnkirk.com
 shawnleahey.com
 shawnlentz.com
-shax.biz
 shayk.uk
 shedevr.org.ru
 sheikhqalamrecords.com
@@ -17160,7 +17152,6 @@ sportgroup.cl
 sportsmandu.com
 spostales.com.ar
 spot-aveo.au
-spot.hk
 spotfist.uk
 spotless.cl
 spotpro.au
@@ -17254,7 +17245,6 @@ stadelmannimmobilien.ch
 staden.nom.za
 stadsbor.com
 stadtwandern.ch
-staglin.hr
 staldemes.nl
 stalgratia.nl
 stalouis.com
@@ -17430,7 +17420,6 @@ strelchenok.com
 strelchenok.ru
 stremar.cl
 stressmap.ru
-stripzona.com
 strobeck.net
 strokin.it
 stromm.com.ar
@@ -17992,6 +17981,7 @@ technologybriefingcenter.com
 technologybroadband.net
 technologywrangler.com
 technopagans.com
+technopagans.eu
 technoreform.com
 technotrance.info
 technova.ro
@@ -18024,7 +18014,6 @@ tedako.com
 tedbuy.com
 teddick.net
 tedfullwood.com
-tedton.hk
 teeman.org
 teghy.info
 tehachapisportsmanclub.com
@@ -19767,7 +19756,6 @@ webmakers.ch
 webmdee.com
 webminer.pro
 webpersonal.cl
-webracuni.hr
 webrathea.org
 webs.vc
 webshite.com
