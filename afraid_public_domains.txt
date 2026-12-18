@@ -1342,7 +1342,6 @@ firsa.cl
 fishfarm.ch
 fishfx.com
 fisipa.com.ar
-fit-tw.com
 fixbigoil.com
 fizicamedicala.ro
 flachs.it
@@ -1657,7 +1656,6 @@ hari.web.id
 hariduwadi.com.np
 hariharadhikari.com.np
 harkadarlami.com.np
-has-a-great.cv
 hasley.org
 hatumena.com
 hauganslekt.no
