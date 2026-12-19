@@ -3249,7 +3249,6 @@ cellar-software.com
 celldata.co.uk
 cellerino.com.ar
 cellfast.md
-celnaya-natura.com
 celsolobo.com
 celtametal.cl
 celticnorse.com
@@ -5529,7 +5528,6 @@ edificiocirrus.com.ar
 edificiolosespinos.cl
 edificiomalecon.com.ar
 edificiopanorama360.cl
-edima.cl
 ediparser.com
 edisa.cl
 edlitmus.info
@@ -6115,7 +6113,6 @@ evillabs.net
 evilninjapirates.com
 evils.in
 evix.cl
-evmed.ro
 evolvica.md
 evonomist.com
 evron-carmel.com
@@ -7815,7 +7812,6 @@ handytreff.net
 hang-kei.com
 hangar123.aero
 hanguk.in
-hanikbloom.com
 hanikblum.com
 hanjaeisbig.com
 hankqq.tk
@@ -16585,6 +16581,7 @@ silentpatriot.com
 silentri.ch
 silentsalvo.com
 silicate.org
+siliconpirate.com
 siliconsurfing.com
 silivan.ro
 silkato.net
@@ -18649,7 +18646,6 @@ traian.com.ar
 train.web.id
 trainingvideos.com.au
 trallala.ch
-tram-gallery.ru
 trameho.com.ar
 trandisur.cl
 trans.am
