@@ -1246,7 +1246,6 @@ apfi-jatim.org
 apibee.pro
 apicultor.eu
 apidir.com
-apl-algo.com
 aplicador.cl
 aplicatieanunturi.ro
 aplusdentalnj.com
@@ -2928,6 +2927,7 @@ cacinfo.com.au
 caciquetec.cl
 cactuschill.com
 cactuschill.net
+cactuschill.org
 cactusmaipu.cl
 cadenadeconfianza.com.ar
 cadenaproductiva.com
@@ -5108,7 +5108,6 @@ dobiss.pl
 docdb.org
 docin60.com
 docklander.com
-docklander.net
 dockstore.pl
 docteur-serban.fr
 docteurvuillemin.ch
@@ -6998,7 +6997,6 @@ garyhong.com
 garymcgill.ca
 garyshood.com
 garyyeung.hk
-gasgus.com.ar
 gasguy.au
 gasparacebo.com.ar
 gasppi.com.ar
@@ -10048,7 +10046,6 @@ kopkom.nl
 koplin.com.br
 kora.cl
 koray.gen.tr
-koreafish.co.kr
 korhonen-o.fi
 korinthos.com.br
 kormann.name
@@ -13648,7 +13645,6 @@ papacantameuna.com
 paparas.com.ar
 papelier.com.br
 papenko.ru
-paper.is
 paperbacksins.com
 paperlyteclient.com
 papertowelnazi.com
@@ -14236,7 +14232,6 @@ pololabrau.com.ar
 poloniacruz.com
 polygonproduction.com
 polyhedramath.com
-polymorphed.com
 polypack.cl
 polytama.co.id
 polytama.com
@@ -16590,7 +16585,6 @@ silentpatriot.com
 silentri.ch
 silentsalvo.com
 silicate.org
-siliconpirate.com
 siliconsurfing.com
 silivan.ro
 silkato.net
@@ -18480,7 +18474,6 @@ tity.pw
 tivita-dyndns.de
 tiwic.com.ar
 tix21.com
-tix21.net
 tiz80.com
 tjarba.com
 tjbaxter.net
@@ -18917,7 +18910,6 @@ udma.su
 udu-dev.xyz
 uebersax.li
 ueppfe.com.ar
-ufblive.co.uk
 ufgqgrid.org
 ufukungor.com
 ug3.net
@@ -19713,7 +19705,6 @@ wbcc.org.au
 wbcwels.at
 wbgentry.com
 wbselangor.com.my
-wbwillbetter.com
 wcalhoun.net
 wcalhoun.us
 wcat.com
