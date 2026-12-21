@@ -141,7 +141,6 @@ ajatar.org
 akitanakarmi.com.np
 akriluss.cl
 aksnapshots.com
-akustica.cl
 alabamasalesrecruitment.com
 alabasgames.com
 alalalal.com
@@ -737,7 +736,6 @@ clarissevalois.com
 clas-sic.ro
 classattack.de
 claudesteiner.ch
-clefs-du-savoir.ch
 clickandmortar.ca
 clientesussalarmas.com.ar
 clienturl.net
@@ -2702,7 +2700,6 @@ nheegen.nl
 nicolai.cl
 nicolasi.com
 nicolasstanchuk.com.ar
-nigelross.com
 nijanandadham.org.np
 nikeinvest.ro
 nikos.im
@@ -3443,7 +3440,6 @@ semenyih.com.my
 semioptimal.net
 sensibleinvesting.com.au
 sensoryoverload.nl
-sentinam.io
 sentinet.co.za
 seprotec.net.br
 sequoiapartners.com
@@ -3939,7 +3935,6 @@ tountas.org
 tourismwelfare.org.np
 tovel.cl
 towerchile.cl
-tozsugianto.com
 train.web.id
 trandisur.cl
 transparency.ar
@@ -3956,7 +3951,6 @@ treyager.com
 trfield58.com
 triangel.cl
 triatlonpacense.es
-tribeoftwo.com
 tribuideas.cl
 trimixt.ro
 trionyx-sal.com
@@ -4084,6 +4078,7 @@ vbrao.com
 vcaptains.com
 ve3.info
 veho.com.au
+veja.ro
 velocitytrans.cl
 ventapel.com
 verbateam.net
@@ -4183,7 +4178,6 @@ wf.md
 whassup.ch
 whatajack.com
 whatastupididea.com
-whenisthenextnhllockout.com
 wherecaniride.com
 whimsy.me
 whiskydice.com
