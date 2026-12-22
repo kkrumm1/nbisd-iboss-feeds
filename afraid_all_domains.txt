@@ -139,7 +139,6 @@
 2weird.com
 30624100.xyz
 30ohm.net
-30x.ru
 31005.me
 3141.co.uk
 32.one.pl
@@ -3774,7 +3773,6 @@ cofko.dj
 cogitar.us
 cogl.ca
 cognescent.net
-cognet.pl
 cognet.ru
 cogni-nn.ru
 cogniq.net
@@ -6131,7 +6129,6 @@ exercetur.com
 exerciseandmind.com
 exid.me
 exigo-capital.com
-exilregierung.at
 exima-stroy.ru
 existi.net
 exmec.cl
@@ -6491,6 +6488,7 @@ fit-premium.tw
 fit-server.de
 fit-tw.com
 fit123.ru
+fitenite.co.za
 fithelp.net
 fitstepper.com
 fiveblacks.com
@@ -6780,7 +6778,6 @@ fsppagos.com
 fsq.be
 fsuiom.org.np
 fteteam.com
-ftp.sh
 ftyc.info
 fu-good.tw
 fuchs.com.ar
@@ -7663,6 +7660,7 @@ guildstashtracker.xyz
 guillemjafer.es
 guillermoselci.com.ar
 guillermosimone.com.ar
+guiltycubicles.org
 guiolife.cl
 guitarcleaning.com
 guitarhaven.com
@@ -7689,6 +7687,7 @@ gutenschwager.us
 guti.cl
 guttversechert.lu
 gutzuki.com
+guyhome.net
 guyvanrijn.com
 guzel.ar
 guzik.ar
@@ -7722,6 +7721,7 @@ h00t.ca
 h0per.ru
 h2hpickem.com
 h2tmt.cn
+h3xtech.com
 h4ck3.ar
 h4rv.com
 h4xxel.org
@@ -8279,6 +8279,7 @@ htkentseltasarim.com.tr
 html5gam.es
 htpc.cl
 htrick.ar
+htygrp.com
 hu-bu.be
 hu-bu.org
 huangqirui.xyz
@@ -8400,6 +8401,7 @@ iberik.es
 iberotek.com
 ibid.hk
 ibideasy.com
+ibiznw.com
 iblesstoday.com
 iborn.hk
 ibraim.ro
@@ -10048,7 +10050,6 @@ kovosrotnitra.com
 kovosrotnitra.sk
 kowaileet.com
 koyevi.net
-koyuman.com
 kozmyc.us
 kp-bhusal.com.np
 kp911.com.ar
@@ -10298,6 +10299,7 @@ laollaproducciones.com.ar
 laosiji.space
 lapachamama-sa.com.ar
 lapchuk.ca
+lapel.net.au
 lapetitemaisonnette.fr
 lapin.li
 lapphuong.com
@@ -12280,7 +12282,6 @@ museumofignorance.com
 mushkoorfoods.co.uk
 mushroomblock.com
 music-menges.si
-music2dot0.com
 musictherapyinscotland.com
 musicwe.ar
 musiksalat.de
@@ -17005,7 +17006,6 @@ southafricans.com
 southeasternnetworks.com
 southern.com.my
 southforkfd.com
-southquay.com
 southsidetinting.com
 southsidetinting.com.au
 southtrestle.com
@@ -19089,6 +19089,7 @@ uvsr.org
 uwgraduation.com
 uwgraduation.net
 uwgraduation.org
+uwh.ch
 uwpho.to
 uwsdrg.org
 uwuowo.com
