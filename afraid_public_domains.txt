@@ -2120,7 +2120,6 @@ ktf.li
 kts2.com.np
 kubevekt.com
 kugya.com
-kulamani.com.np
 kumarrokamagar.com.np
 kunglin.com
 kutakutik.or.id
@@ -3920,7 +3919,6 @@ tomasolexa.com
 tombu.net
 tontolabica.com
 tonydiamond.org
-topcargoteam.cl
 topendcorp.com.au
 tophosters.ru
 topmoto.pl
