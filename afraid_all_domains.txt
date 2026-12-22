@@ -74,7 +74,6 @@
 1p1.ro
 1projekts.lv
 1ssquared.com
-1stag.com
 1stbdc.pt
 1stdatalink.com
 1sthaverfordwestscoutgroup.org.uk
@@ -165,7 +164,6 @@
 3d-hub.ro
 3d-mart.ru
 3delta.net
-3dfx.se
 3dlasermachining.com
 3dpro.ro
 3es.in
@@ -2021,6 +2019,7 @@ bazaarhalloffame.com
 bazaarion.gr
 bazarhadaf.com
 bazw.com
+bazzawill.info
 bbbholdings.com
 bbcpalace.com
 bbcraft.net
@@ -2382,7 +2381,6 @@ bizcom.com.ar
 biztoe.com
 biztrack.my
 bizuit.com
-bizuit.com.ar
 bizwiz1.com
 bizzbooks.co.za
 bizzmark.biz
@@ -4675,6 +4673,7 @@ deincon.com.ar
 deine-3d-figur.de
 deine3dfigur.de
 deiu.eu
+deiwerchaleal.com
 dejeab.se
 dejongs.us
 dekeyser.us
@@ -5876,7 +5875,6 @@ eqweb.hk
 er.name.tr
 eral.si
 erbilek.com.tr
-erc.hr
 ercanerol.com.tr
 erdavet.ro
 erdek24.com
@@ -7882,7 +7880,6 @@ haxzdirectaccess.net
 hayterandsmythejoinery.co.uk
 hazimano.hu
 hazzacraft.net
-hb9frm.ch
 hbdatabase.info
 hbdunes.com
 hberlin.de
@@ -8160,7 +8157,6 @@ homedomn.com
 homegecko.org
 homelinuxserver.org
 homelylark.uk
-homeoncloud.ca
 homeonthewater.com
 homeplex.it
 homerusso.ru
@@ -12060,7 +12056,6 @@ moonangel.com
 mooncal.ch
 moonleaves.com
 moonlighttennis.ca
-moonstar.com.np
 mooo.com
 mooo.info
 moorcroft-associates.co.uk
@@ -13486,7 +13481,6 @@ owmybutt.org
 oxfordthaifoundation.net
 oxigenogema.com.ar
 oxillator.com
-oxsec.com.mx
 oxygen.net.za
 oystereo.com
 oyuncetesi.com
@@ -16473,7 +16467,6 @@ shufflebee.ch
 shuklapratiksha.com.np
 shulyaka.org.ru
 shupilka.cl
-shutterread.com
 shutupanddance.de
 shuvampaints.com.np
 shyamprasadgiri.com.np
@@ -17581,7 +17574,6 @@ suzannehuffman.com
 suzannesorganicssalon.com
 suzannezorich.com
 sv-italia.it
-svansen.se
 svargas.cl
 svarnas.eu
 svart.nu
@@ -18333,7 +18325,6 @@ thongthaitextile.com
 thor-management.com.ar
 thormen.com
 thos.ro
-thoughtsofblood.com
 thoughtstash.biz
 thoughtstash.com
 thoughtstash.net
