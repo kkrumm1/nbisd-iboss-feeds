@@ -2330,7 +2330,6 @@ biranchipoudyal.com.np
 birchmeier.org
 birchmeier.systems
 birco.com.ar
-birdriver.org
 birenboim.com
 birendrakathayat.com.np
 birendrarawal.com.np
@@ -7278,6 +7277,7 @@ glowacka.eu
 glowmouse.com
 glowshells.com
 glowshells.net
+glsys.ca
 glxnk.com
 glycel.tw
 glyphosateinfood.com
@@ -12056,6 +12056,7 @@ moonangel.com
 mooncal.ch
 moonleaves.com
 moonlighttennis.ca
+moonstar.com.np
 mooo.com
 mooo.info
 moorcroft-associates.co.uk
