@@ -2314,7 +2314,6 @@ biogenxxi.com.ar
 bioinformatics.se
 biomed.com.ar
 biometrika.cl
-biomx.tw
 bionicos.cl
 bioph.org
 biophotonics.com.au
@@ -8943,7 +8942,6 @@ islife.com.br
 islsystem.it
 ismavatar.com
 isn.cl
-isnet.com
 iso8583.info
 isodoom.ch
 isoftdev.co.uk
@@ -20298,7 +20296,6 @@ yugadiluitel.com.np
 yugalkishor.com.np
 yugeshpandey.com.np
 yuhu.ro
-yujen.tw
 yukejang.com
 yukmedia.com
 yukon.ar
@@ -20470,7 +20467,6 @@ zopyra.com
 zorcrux.com
 zornhaw.pl
 zort.cl
-zorya.ar
 zotov.ca
 zotova.ca
 zoxsoft.com
