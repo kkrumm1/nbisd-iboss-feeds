@@ -764,8 +764,6 @@ coldata.com.br
 colegioelprado.cl
 colegiosanmarcel.cl
 colfamor.com.ar
-colloky.cl
-colloky.com.pe
 comercialzavi.cl
 comit.com.ar
 comma.pw
@@ -1572,7 +1570,6 @@ grid-tronix.com
 grid2road.com
 gridtoroad.com
 grifflwech.de
-grilli.cl
 groomthegroom.com
 groomthegroom.net
 groundfloorsolutions.co.uk
@@ -2792,7 +2789,6 @@ onlinechildcareclass.com
 ooj.cz
 oops.wtf
 opalfz.ar
-opaline.cl
 opazo.cl
 open-autonomy.com
 open-window.de
