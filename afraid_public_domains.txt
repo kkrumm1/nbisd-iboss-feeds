@@ -2479,7 +2479,6 @@ minecraft.pe
 minecraftr.us
 minetest.land
 mini-itx-pc.ro
-miningsteel.cl
 mira.nom.za
 miraur.ro
 mirceasandu.ro

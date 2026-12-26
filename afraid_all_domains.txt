@@ -1788,7 +1788,6 @@ aysalarmas.com.ar
 ayvaparmar.com
 az161.ru
 az61.ru
-azadar.in
 azam.dj
 azarmassu.cl
 azeroth-wow.com
@@ -4400,7 +4399,6 @@ danielpickford.com
 danielrcrawford.com
 danielwheatfall.com
 danilomussi.tk
-danisia.md
 danissia.md
 danjavasiliev.net
 danland.info
@@ -5083,7 +5081,6 @@ doamnacucoc.ro
 doan-consulting.com
 doanlong.com
 doaraici.ro
-dobbels.com
 dobiss.pl
 docdb.org
 docin60.com
@@ -6483,7 +6480,6 @@ fithelp.net
 fitstepper.com
 fiveblacks.com
 fivva.net
-fiwers.cl
 fixbigoil.com
 fixed.cl
 fixitcomputers.co.nz
@@ -13291,6 +13287,7 @@ openbox.cl
 openbrainstorm.com
 openbsd-br.org
 openchain.pt
+openchoice.cl
 openclubparana.com.ar
 opencomms.org
 openflow.ru
