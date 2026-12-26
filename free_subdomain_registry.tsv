@@ -247,6 +247,7 @@ _acme-challenge.veirt.is-a.dev	Veirt	b6926167b7faffc87b1304a07f719c54._acme.deno
 _acme-challenge.www.devspace.reaver.is-a.dev	playreaver	
 _acme-challenge.yanle.is-a.dev	Listencur	e2dfdab9-e9b3-466c-8190-7bd129c87489.auth.acme-dns.io
 _acme-challenge.yazan.is-a.dev	vwh	bca763a386bfb0628e65f2de6f766e08._acme.deno.net
+_amplify-challenge.basils.is-a.dev	1-basil	
 _amplify-challenge.tynric.is-a.dev	Tynric	
 _aster-verify.mshkh.is-a.dev	mshkh-dev	
 _aster-verify.vid.is-a.dev	condshu	
@@ -300,6 +301,8 @@ _autodiscover._tcp.stefdp.is-a.dev	Stef-00012
 _b60f3c51e22fb609c60ea20597b4d1a4.henry.is-cool.dev	henry.f22@gmail.com	F7A4E7CB554B55B0C035D3BFD90DBFA2.6139A61EF539D34581A64B1912BE479B.8ph3gkL9q0.comodoca.com
 _beehiiv-authentication-0b338.maseblog.is-a.dev	MaseDev33	
 _brain-mail.avithegod.is-a.dev	Avithegod2010	
+_caldavs._tcp.lyh.is-a.dev	minhhi3n	
+_carddavs._tcp.lyh.is-a.dev	minhhi3n	
 _cf-custom-hostname.aadijain.is-a.dev	Aadi378-create	
 _cf-custom-hostname.ahmedsaif.is-a.dev	Ahmed112234	
 _cf-custom-hostname.alianalytics.is-a.dev	alimuhammadshaker-png	
@@ -324,6 +327,7 @@ _cf-custom-hostname.evtrax.is-a.dev	sherifuuu16-spec
 _cf-custom-hostname.floodaffection.is-a.dev	floodaffection	
 _cf-custom-hostname.geovanalemos.is-a.dev	geovanamlf	
 _cf-custom-hostname.harindarpilania.is-a.dev	harry00008	
+_cf-custom-hostname.huduoduo.is-a.dev	JOJO-827	
 _cf-custom-hostname.jic0.is-a.dev	mohamedalhajji	
 _cf-custom-hostname.jimin.is-a.dev	j243kim	
 _cf-custom-hostname.johnninan.is-a.dev	JohnNinan117	
@@ -348,6 +352,7 @@ _cf-custom-hostname.prakash.is-a.dev	Prakashmaheshwaran
 _cf-custom-hostname.pranauv.is-a.dev	Pranauv438	
 _cf-custom-hostname.radar.victorvieira.is-a.dev	VictorCCVieira	
 _cf-custom-hostname.rakhul.is-a.dev	rakhulprakash	
+_cf-custom-hostname.reayou.is-a.dev	jerrydontlikeyou	
 _cf-custom-hostname.richardxavierqa.is-a.dev	RichardDev883	
 _cf-custom-hostname.riteenshaw.is-a.dev	RITEEN2002	
 _cf-custom-hostname.sahilsharma.is-a.dev	sahilxharma	
@@ -760,6 +765,7 @@ _discord.yurei.is-a.dev	yurehito
 _discord.zaorinu.is-a.dev	zaorinu	
 _discord.zeaxey.is-a.dev	Pixel556	
 _discord.zo7al.is-a.dev	iiZo7al	
+_dmarc.101agilabs.is-a.dev	101AGILabs	
 _dmarc.104.is-a.dev	QuinceTart10	
 _dmarc.aayushate.is-a.dev	Aayush-Ate	
 _dmarc.abdelkarimaityahia.is-a.dev	karimait12	
@@ -819,11 +825,13 @@ _dmarc.jakewalklate.is-a.dev	jakewalklate
 _dmarc.javier.is-a.dev	Javiito32	
 _dmarc.jean-arthur.is-a.dev	8n9ght	
 _dmarc.kaleem.is-a.dev	imkaleemahmad	
+_dmarc.kartikpareek.is-a.dev	kartikkparik	
 _dmarc.kishoremuniyasamy.is-a.dev	KishoreXO	
 _dmarc.lenadijksma.is-a.dev	LenaDijksma	
 _dmarc.linus.is-a.dev	linuskang	
 _dmarc.linuslz.is-a.dev	linuslz	
 _dmarc.lourenco.is-a.dev	crytsalsl2	
+_dmarc.lyh.is-a.dev	minhhi3n	
 _dmarc.m1st4ck.is-a.dev	m1st4ck	
 _dmarc.mail.alexgaming.is-a.dev	alexgamingdev	
 _dmarc.mail.jyothibasu.is-a.dev	jyothi-basu	
@@ -854,6 +862,9 @@ _dmarc.prapan.is-a.dev	prapanbiswas
 _dmarc.prathameshpatil.is-a.dev	prathamesh-patil-5090	
 _dmarc.prathampatil.is-a.dev	prathamesh-patil-5090	
 _dmarc.pratz.is-a.dev	prathamesh-patil-5090	
+_dmarc.pratzconnect.is-a.dev	prathamesh-patil-5090	
+_dmarc.pratzglobal.is-a.dev	prathamesh-patil-5090	
+_dmarc.pratzintl.is-a.dev	prathamesh-patil-5090	
 _dmarc.prayogo.is-a.dev	riotrip	
 _dmarc.primarizki.is-a.dev	vindalfr-k	
 _dmarc.princetheprogrammer.is-a.dev	10xdev4u-alt	
@@ -901,13 +912,16 @@ _dmarc.voda.is-a.dev	voda0461
 _dmarc.vrdn.is-a.dev	Vardhan-IMMIDI	
 _dmarc.vyrn.is-a.dev	vyrn-dev	
 _dmarc.wren-sunfish.is-a.dev	wren-sunfish	
+_dmarc.yongji.is-a.dev	panda-lror7l	
 _dmarc.yourfiyan.is-a.dev	Yourfiyan	
 _dmarc.yths.is-a.dev	pepsiaaluchat-hash	
 _dmarc.yxz.is-a.dev	yz9551	
 _dnsauth.bostjan.is-a.dev	bostjans	
 _dnslink.daoch4n.is-a.dev	daoch4n	
 _domainkey.gh0stp4wz.is-a.dev	GH0STP4WZ	
+_f7a43d8c201a0f85d3bbf15bbad45af4.basils.is-a.dev	1-basil	_d65339eec3878a2a4ed78323db81de06.wzccmgtwzk.acm-validations.aws
 _fd210e9f95639b876de6454884fdece2.nawazz-ish.is-a.dev	Nawazz-ish	_eb057545af31072919ea3cd1c094359b.wzccmgtwzk.acm-validations.aws
+_foundermail.101agilabs.is-a.dev	101AGILabs	
 _gh-50xsuisse-o.50x.is-a.dev	MullerIsabella	
 _gh-alexgaming-dev-o.alexgaming.is-a.dev	alexgamingdev	
 _gh-deadcodegames-o.deadcode.is-a.dev	RichardKanshen	
@@ -928,7 +942,6 @@ _git-pages-repository.arielx.is-a.dev	AcideFluorhydrique
 _git-pages-repository.blog.arielx.is-a.dev	AcideFluorhydrique	
 _git-pages-repository.blog.vaishnavs.is-a.dev	Vaishnav-Sabari-Girish	
 _git-pages-repository.forever2k38.is-a.dev	forever2k38	
-_git-pages-repository.indium114.is-a.dev	indium114	
 _git-pages-repository.krzysztof-kawalek.is-a.dev	krzkawa	
 _git-pages-repository.ray.arielx.is-a.dev	AcideFluorhydrique	
 _git-pages-repository.samposa.is-a.dev	slowlomaster	
@@ -1032,6 +1045,7 @@ _github-pages-challenge-antorpi314.antor.is-a.dev	AntorPi314
 _github-pages-challenge-antton-dev.antton.is-a.dev	antton-dev	
 _github-pages-challenge-anubhavsingh0708.anubhav.is-a.dev	anubhavsingh0708	
 _github-pages-challenge-apoo711.aryan-gupta.is-a.dev	Apoo711	
+_github-pages-challenge-apoorv404.apoorvjadhav.is-a.dev	Apoorv404	
 _github-pages-challenge-arabiancoconut.arabiancoconut.is-cool.dev	p11h0ifd@duck.com	
 _github-pages-challenge-arafat-suhail-dar.arafat-suhail.is-a.dev	arafat-suhail-dar	
 _github-pages-challenge-aravindgit20.aravindhan.is-a.dev	Aravindgit20	
@@ -1340,6 +1354,7 @@ _github-pages-challenge-jerrydev210.ramkumar.is-a.dev	JerryDev210
 _github-pages-challenge-jesgran.calzdani.is-a.dev	Jesgran	
 _github-pages-challenge-jesgran.jesgran.is-a.dev	Jesgran	
 _github-pages-challenge-jeusbausa.jeusbausa.is-a.dev	jeusbausa	
+_github-pages-challenge-joseasv.joseasv.is-a.dev	joseasv	
 _github-pages-challenge-joshatticus.joshatticus.is-a.dev	JoshAtticus	
 _github-pages-challenge-josiahstevesam.josiahh.is-a.dev	JosiahSteveSam	
 _github-pages-challenge-jpgomz.jpgomz.is-a.dev	jpgomz	
@@ -1367,6 +1382,7 @@ _github-pages-challenge-karlowsmorris.karlows.is-a.dev	karlowsmorris
 _github-pages-challenge-karthik-019.jin.is-a.dev	karthik-019	
 _github-pages-challenge-karthik-raja20.karthik-raja.is-a.dev	Karthik-Raja20	
 _github-pages-challenge-karthikmurakonda.karthikmurakonda.is-a.dev	karthikmurakonda	
+_github-pages-challenge-karunlk.karun-lakshman.is-a.dev	karunlk	
 _github-pages-challenge-kaustubhxyz.kaustubh.is-a.dev	kaustubhxyz	
 _github-pages-challenge-keks-magazin.keks-magazin.is-local.org	sono@sono.is-a.dev	
 _github-pages-challenge-kenwuqianghao.kenwu.is-a.dev	KenWuqianghao	
@@ -1439,6 +1455,7 @@ _github-pages-challenge-mahm0udhazem.mahm0udhazem.is-a.dev	Mahm0udhazem
 _github-pages-challenge-mahmoudbayoumi-ai.mahmoud-ai.is-a.dev	MahmoudBayoumi-AI	
 _github-pages-challenge-mahunaromaric.mahuna.is-a.dev	mahunaromaric	
 _github-pages-challenge-mak-skb-786.muhammadasad.is-a.dev	mak-skb-786	
+_github-pages-challenge-malik-zain-555.zikakito.is-a.dev	Malik-Zain-555	
 _github-pages-challenge-mani-cwaf.mani.is-a-fullstack.dev	dhingramsp@gmail.com	
 _github-pages-challenge-manoj-c.manojc.is-a.dev	manoj-c	
 _github-pages-challenge-marcossatoshi.satoshi.is-a.dev	marcossatoshi	
@@ -1450,6 +1467,7 @@ _github-pages-challenge-mdraf1.rafi.is-a.dev	MdRaf1
 _github-pages-challenge-meeturglider.hari.is-a.dev	meeturglider	
 _github-pages-challenge-megumikatou02.yukiookii.is-a.dev	MegumiKatou02	
 _github-pages-challenge-meloshaya.meloshaya.is-a.dev	meloShaya	
+_github-pages-challenge-mercurieus.mercurieus.is-a.dev	Mercurieus	
 _github-pages-challenge-mesae00.sae.is-a.dev	mesae00	
 _github-pages-challenge-mesflit.mesflit.is-a.dev	mesflit	
 _github-pages-challenge-mfaour34.mfaour.is-a.dev	mfaour34	
@@ -1518,6 +1536,7 @@ _github-pages-challenge-ninja-5000.canavan.is-a.dev	Ninja-5000
 _github-pages-challenge-njuken.nesh.is-a.dev	njuken	
 _github-pages-challenge-nobody5050.6502.is-a.dev	nobody5050	
 _github-pages-challenge-noma4321.noma.is-a.dev	Noma4321	
+_github-pages-challenge-nonutsayan.ayanshaikh.is-a.dev	nonutsayan	
 _github-pages-challenge-noobshubham.shubham.is-a.dev	noobshubham	
 _github-pages-challenge-not-a-ethan.not-ethan.is-a.dev	not-a-ethan	
 _github-pages-challenge-not-a-ethan.services.not-ethan.is-a.dev	not-a-ethan	
@@ -1942,6 +1961,8 @@ _google-site-verification.areej.is-a.dev	areejoukal
 _google-site-verification.mohammadbharmal.is-a.dev	mohammadbharmal36-oss	
 _imaps._tcp.benat.is-a.dev	BenatEiguren	
 _imaps._tcp.gh0stp4wz.is-a.dev	GH0STP4WZ	
+_imaps._tcp.lyh.is-a.dev	minhhi3n	
+_jmap._tcp.lyh.is-a.dev	minhhi3n	
 _lovable.rma.is-a.dev	royalmuhammed	
 _minecraft._tcp.duyundz.is-a.dev	DuyunDzz	
 _minecraft._tcp.game.tunzisme.is-a.dev	Tunz152	
@@ -1949,8 +1970,10 @@ _minecraft._tcp.mc.3gee.is-a.dev	3geETR
 _minecraft._tcp.mc.formuna.is-a.dev	FormunaGit	
 _minecraft._tcp.mc.neonsmp.is-a.dev	Ne0nt1	
 _minecraft._tcp.mc.okurka.is-local.org	kontact@weatherscout.zone.id	
+_minecraft._tcp.mc.padawan985.is-a.dev	Padawan986	
 _minecraft._tcp.play.customroles.is-local.org	kontact@weatherscout.zone.id	
 _minecraft._tcp.play.okurka.is-local.org	kontact@weatherscout.zone.id	
+_mta-sts.lyh.is-a.dev	minhhi3n	
 _mta-sts.mail.zurai02.is-a.dev	zurai02	
 _mta-sts.zurai02.is-a.dev	zurai02	
 _openai-site-verification.aadijain.is-a.dev	Aadi378-create	
@@ -1979,6 +2002,7 @@ _openai-site-verification.floodaffection.is-a.dev	floodaffection
 _openai-site-verification.geovanalemos.is-a.dev	geovanamlf	
 _openai-site-verification.harindarpilania.is-a.dev	harry00008	
 _openai-site-verification.huangyd.is-a.dev	hyd0309	
+_openai-site-verification.huduoduo.is-a.dev	JOJO-827	
 _openai-site-verification.jic0.is-a.dev	mohamedalhajji	
 _openai-site-verification.jimin.is-a.dev	j243kim	
 _openai-site-verification.johnninan.is-a.dev	JohnNinan117	
@@ -2020,6 +2044,7 @@ _openai-site-verification.xavierbarriga.is-a.dev	xavierbarriga
 _openai-site-verification.zhaoyuxiao.is-a.dev	IKUNJoyce	
 _polpomail-verify.hasibur.is-a.dev	md-hasibur-rahman	
 _pop3s._tcp.gh0stp4wz.is-a.dev	GH0STP4WZ	
+_pop3s._tcp.lyh.is-a.dev	minhhi3n	
 _railway-verify.agustincisnero.is-a.dev	aguscisnero19-eng	
 _railway-verify.aqmal.is-a.dev	A-Q-M-A-L	
 _railway-verify.argon.is-a.dev	geon0078	
@@ -2038,14 +2063,17 @@ _railway-verify.tanmayupadhyay.is-a.dev	tanmay0922
 _railway-verify.vedant.is-a.dev	vedantdas312-cell	
 _redirect.renewsoton.is-cool.dev	167791450+harilaosk@users.noreply.github.com	
 _serveo-authkey.git.vmbbi.is-a.dev	vmbbi	
+_smtp._tls.lyh.is-a.dev	minhhi3n	
 _smtp._tls.mshkh.is-a.dev	mshkh-dev	
 _smtp._tls.rohith.is-a.dev	Rohith-Shimori	
 _smtp._tls.vid.is-a.dev	condshu	
 _smtps._tcp.gh0stp4wz.is-a.dev	GH0STP4WZ	
 _spf.mail.zurai02.is-a.dev	zurai02	
 _submission._tcp.benat.is-a.dev	BenatEiguren	
+_submissions._tcp.lyh.is-a.dev	minhhi3n	
 _tunnelto-verify.smart-locker.tegar.is-a.dev	tegarmuhamad122-cmd	
 _tunnelto-verify.srv.tegar.is-a.dev	tegarmuhamad122-cmd	
+_ua-auto-config.lyh.is-a.dev	minhhi3n	
 _vercel.0-0.is-a.dev	FWEEaaaa1	
 _vercel.01harshith.is-a.dev	couldbeharshith	
 _vercel.0xamit.is-a.dev	amitgoesbrr	
@@ -2264,6 +2292,7 @@ _vercel.ahmadkhan.is-a.dev	Ahmedkhn143
 _vercel.ahmadnh.is-a.dev	ahmadnhy	
 _vercel.ahmadyusuf.is-a.dev	Ahmadusoap	
 _vercel.ahmd.is-a.dev	AhmadAmin02	
+_vercel.ahmed-abdulsalam.is-a.dev	3bsalam-1	
 _vercel.ahmed-mamdoh.is-a.dev	Ahmed-Mamdoh	
 _vercel.ahmed.is-a.dev	AhmedOsamaMath	
 _vercel.ahmedadel.is-a.dev	AhmedDula	
@@ -2300,6 +2329,7 @@ _vercel.akan.is-a.dev	amariwawa
 _vercel.akanksha.is-a.dev	AkankshaMishra2	
 _vercel.akashdeepmaity.is-a.dev	akashdeepmaity4	
 _vercel.akashgupta.is-a.dev	akashgupta221	
+_vercel.akashk.is-a.dev	akashkbuilds-collab	
 _vercel.akashkaintura.is-a.dev	UGilfoyle	
 _vercel.akashkumar.is-a.dev	akash-kumar-dev	
 _vercel.akashpriyadarshi.is-a.dev	AkashPriyadarshii	
@@ -2315,6 +2345,7 @@ _vercel.akhilsaklani.is-a.dev	akhilsaklani7coder
 _vercel.akib.is-a.dev	akibsaleh	
 _vercel.akila.is-a.dev	Akila-Wasalathilaka	
 _vercel.akilaymaan.is-a.dev	akilaymaan	
+_vercel.akki.is-a.dev	aeeakki	
 _vercel.akmal.is-a.dev	rapelista	
 _vercel.akmalsyrf.is-a.dev	akmalsyrf	
 _vercel.akram.is-a.dev	BarriBarri20	
@@ -2355,6 +2386,7 @@ _vercel.alexander.is-a.dev	aalexlpez
 _vercel.alexanderlopez.is-a.dev	nuveneqra007-rgb	
 _vercel.alexandra.is-a.dev	alexxandraSalazar	
 _vercel.alexis-michell.is-a.dev	Alexis-mish	
+_vercel.alexis-palicte.is-a.dev	Alexis20050	
 _vercel.alexismansilla.is-a.dev	Dv-del	
 _vercel.alexvun.is-a.dev	AlexBearBear0319	
 _vercel.alfan-januar.is-a.dev	Arsenfa	
@@ -2473,6 +2505,7 @@ _vercel.anes-laieb.is-a.dev	anesTvT
 _vercel.anes.is-a.dev	anesdiaf	
 _vercel.anexlbk.is-a.dev	anexlbk	
 _vercel.ange.is-a.dev	angebhd	
+_vercel.angelo.is-a.dev	itsme-angeloo	
 _vercel.angelojoe.is-a.dev	angelojoe20	
 _vercel.anide.is-a.dev	An-ide	
 _vercel.anilabhange.is-a.dev	BinaryFighter-01	
@@ -2817,6 +2850,7 @@ _vercel.bharatmarwah.is-a.dev	Bharatmarwah
 _vercel.bhargav.is-a.dev	BhargavChowdaryBala	
 _vercel.bharz.is-a.dev	BharZInstein	
 _vercel.bhaskarydv.is-a.dev	yadavbhaskar2608	
+_vercel.bhavishya.is-a.dev	xeonnnn	
 _vercel.bhavy.is-a.dev	bhavyup	
 _vercel.bhavya.is-a.dev	bhavyatadvi	
 _vercel.bhavyagupta.is-a.dev	BhavyaGupta315	
@@ -3035,6 +3069,7 @@ _vercel.daffadaf.is-a.dev	daffadaf
 _vercel.dai.is-a.dev	ncdai	
 _vercel.daim.is-a.dev	sYnceDez41	
 _vercel.daisukie.is-a.dev	DaisuKiee	
+_vercel.daiva-fauzani.is-a.dev	mochivated	
 _vercel.daiwiik.is-a.dev	daiv09	
 _vercel.daksh.is-a.dev	Daksh-create349	
 _vercel.dakshmalik.is-a.dev	daksh-malik32	
@@ -3168,6 +3203,7 @@ _vercel.dhruvkhanna.is-a.dev	Aquila69420
 _vercel.diablo.is-a.dev	demondiablo2823-png	
 _vercel.diana.is-a.dev	Surita-pixel	
 _vercel.diegodepablo.is-a.dev	Diegodepab	
+_vercel.digvijay.is-a.dev	digvijaysingh10	
 _vercel.dikhyant-satapathy.is-a.dev	dikhyantsatpathy-ui	
 _vercel.dilan.is-a.dev	lynx7843	
 _vercel.dilawar.is-a.dev	dkonlycomputer	
@@ -3640,6 +3676,7 @@ _vercel.hertx.is-a.dev	xHertx
 _vercel.heureux.is-a.dev	anandhakrishnan13	
 _vercel.heyaarav.is-a.dev	Aarav-07	
 _vercel.heygaurav.is-a.dev	Gaurav7974	
+_vercel.heyimfuaad.is-a.dev	fuaadabdullah	
 _vercel.heykarthik.is-a.dev	Karthikeyan10022003	
 _vercel.heysachin.is-a.dev	sachins-devloper	
 _vercel.heyshaquib.is-a.dev	heyshaquib	
@@ -3655,6 +3692,7 @@ _vercel.hieutrung.is-a.dev	huynhphamhieutrung
 _vercel.hikmetsuicmez.is-a.dev	hikmetsuicmez	
 _vercel.hilmi.is-a.dev	hilmikt	
 _vercel.him-sharma.is-a.dev	himshxrmx	
+_vercel.himanshi.is-a.dev	himanshii-dev	
 _vercel.himanshu-hegde.is-a.dev	HimanshuHegde	
 _vercel.himanshupal.is-a.dev	himanshu-pal419845	
 _vercel.himanshupal1.is-a.dev	himanshu-pal419845	
@@ -3684,6 +3722,7 @@ _vercel.hritik.is-a.dev	hritik2004-cse
 _vercel.hrsh.is-a.dev	Harshvardhan5703	
 _vercel.hrshvrdhn.is-a.dev	Harsh-Betty	
 _vercel.hrushi.is-a.dev	HrushikeshAnandSarangi	
+_vercel.hshkoukani.is-a.dev	Hasan-Shkoukani	
 _vercel.hsn.is-a.dev	hasan-bro-coder	
 _vercel.htetzarni.is-a.dev	retardH	
 _vercel.hubertzavaleta.is-a.dev	HMaxZcar	
@@ -4058,6 +4097,7 @@ _vercel.kartik.is-a.dev	KartikGupta2007
 _vercel.kartikey.is-a.dev	awesome-kartikey	
 _vercel.karwan.is-a.dev	KarwaN001	
 _vercel.karyam.is-a.dev	F0RREALTHO	
+_vercel.kashif.is-a.dev	kashifahmed-dev	
 _vercel.kasili.is-a.dev	kasiliwachiye	
 _vercel.katagiriyuichi.is-a.dev	psychokatagiri	
 _vercel.katerina.is-a.dev	Katerina137	
@@ -4144,6 +4184,7 @@ _vercel.kishore45.is-a.dev	Kishore-R45
 _vercel.kito.is-a.dev	KitoMCVN	
 _vercel.kitr.is-a.dev	sillykitr	
 _vercel.kityee.is-a.dev	Kityee-ee	
+_vercel.kiuhip.is-a.dev	kiuhip	
 _vercel.kivostudio.is-a.dev	kivostudioo-alt	
 _vercel.kiwu.is-a.dev	staridentity	
 _vercel.kj.is-a.dev	Kesav2k04	
@@ -4225,6 +4266,7 @@ _vercel.kyymidnight.is-a.dev	kyymidnight404
 _vercel.kznvisuals.is-a.dev	anwailkhairat5	
 _vercel.l2cachemiss.is-a.dev	jacobm-gavin	
 _vercel.laavesh.is-a.dev	aviiciii	
+_vercel.lackoy.is-a.dev	lackoy	
 _vercel.laeswo.is-a.dev	laeswo	
 _vercel.laindev.is-a.dev	maingiangu-svg	
 _vercel.laith-mahdi.is-a.dev	LaithMahdi	
@@ -4542,6 +4584,7 @@ _vercel.mig.is-a.dev	miguelaram2016
 _vercel.miguel-oliva.is-a.dev	Raiderstor	
 _vercel.miguelmempin.is-a.dev	euruuuuu	
 _vercel.miguelnogueirapinho.is-a.dev	trippytheog	
+_vercel.mihir-udupa.is-a.dev	Mihir611	
 _vercel.mihirgoswami.is-a.dev	mihir2006	
 _vercel.mikcudip.is-a.dev	mikcudip	
 _vercel.mikebamidele.is-a.dev	Mike-Bamidele	
@@ -4578,6 +4621,7 @@ _vercel.mjresu.is-a.dev	mjdsj
 _vercel.mk.is-a.dev	mkexe1	
 _vercel.mkdr.is-a.dev	klsxgh	
 _vercel.mkishore.is-a.dev	mkishoredev	
+_vercel.mm-rakib.is-a.dev	Rakibul1217	
 _vercel.moashraf.is-a.dev	mooashraf33	
 _vercel.moataz.is-a.dev	moatazsmohamed	
 _vercel.mochivn.is-a.dev	duongduccuong18-star	
@@ -4644,6 +4688,7 @@ _vercel.mrudul.is-a.dev	mruduljohn
 _vercel.mrzamzam.is-a.dev	mursalin-decen	
 _vercel.ms22.is-a.dev	MishraShardendu22	
 _vercel.msafwan.is-a.dev	Msafwn	
+_vercel.msaifali.is-a.dev	Dare-MSA	
 _vercel.msaleh.is-a.dev	MohamedSaleh2005321	
 _vercel.msh.is-a.dev	HARSHA-1671	
 _vercel.mshahidhanif.is-a.dev	mshahidhanif1	
@@ -5079,6 +5124,7 @@ _vercel.pranoy.is-a.dev	pranoyafk
 _vercel.pranshu.is-a.dev	PranshuPujara	
 _vercel.prantikg.is-a.dev	pr4x9s	
 _vercel.prasadkapile.is-a.dev	prasadk-06	
+_vercel.prasannapatil.is-a.dev	PRASANNA5-x	
 _vercel.prasetyobintang.is-a.dev	retinoladapelene	
 _vercel.prash.is-a.dev	prash240303	
 _vercel.prashil.is-a.dev	prashilthul	
@@ -5293,6 +5339,7 @@ _vercel.redblog.is-a.dev	CrisChr
 _vercel.redo.is-a.dev	redotomi	
 _vercel.refh4ck.is-a.dev	REFH4CK	
 _vercel.rehanilyastech.is-a.dev	rehanilyas20196-design	
+_vercel.rehankhan.is-a.dev	IRehanKhanI	
 _vercel.rehann.is-a.dev	rehandal	
 _vercel.reiiv.is-a.dev	revansp	
 _vercel.reinaldovombo.is-a.dev	reinaldo-vombo	
@@ -5694,6 +5741,7 @@ _vercel.shashivardhan.is-a.dev	shashivardhan-dev
 _vercel.shaurya-singh.is-a.dev	Zmy-Shaurya	
 _vercel.shaurya-singhal.is-a.dev	Shaurya-Singhal-2006	
 _vercel.shauryabhatt.is-a.dev	PLAYER-333	
+_vercel.shauryatiwari.is-a.dev	shaurya-tiwari	
 _vercel.shayan-sami.is-a.dev	shayanbhatti0002-crypto	
 _vercel.shayan.is-a.dev	shayan-zaheer	
 _vercel.sheersh.is-a.dev	Snehiltiwari07	
@@ -5738,6 +5786,7 @@ _vercel.shreshth.is-a.dev	Shreshth-1
 _vercel.shreshtha.is-a.dev	spiderkd	
 _vercel.shresthaoshan.is-a.dev	shresthaoshan	
 _vercel.shrey-saraswat.is-a.dev	shreysaraswatweb	
+_vercel.shreya-bhat.is-a.dev	shreyabhat75	
 _vercel.shreya-roy.is-a.dev	shreya-roy1	
 _vercel.shreya.is-a.dev	techieshreya	
 _vercel.shreyansh.is-a.dev	ShreyanshVishwakarma	
@@ -5844,6 +5893,7 @@ _vercel.sohag.is-a.dev	sohag02
 _vercel.sohail.is-a.dev	MSohailShahzad1	
 _vercel.sohailaelghazi.is-a.dev	SohailaELGHAZI	
 _vercel.soham-das.is-a.dev	theDevSoham	
+_vercel.sohampingat.is-a.dev	sohampingat	
 _vercel.sohum.is-a.dev	sohumcs	
 _vercel.solomon.is-a.dev	solomon-mh	
 _vercel.sombochea.is-a.dev	sombochea	
@@ -5964,6 +6014,7 @@ _vercel.surajsanwal.is-a.dev	suraj235
 _vercel.surajsingh.is-a.dev	tamnisan	
 _vercel.surajvyavahare.is-a.dev	suraj-vyavahare	
 _vercel.sureshpradhana.is-a.dev	SureshPradhana	
+_vercel.suryakumarm.is-a.dev	MSuryakumar4550	
 _vercel.sush.is-a.dev	moysush	
 _vercel.sushantos.is-a.dev	Sushantku1099	
 _vercel.sushii.is-a.dev	linuskang	
@@ -6542,6 +6593,7 @@ _vercel.zarir.is-a.dev	ZarirDev
 _vercel.zariyan.is-a.dev	MuhammadZariyanAsif123	
 _vercel.zaro.is-a.dev	Zaroscript	
 _vercel.zayd.is-a.dev	Zaydme	
+_vercel.zebso.is-a.dev	zebso	
 _vercel.zecca.is-a.dev	zeccacpp	
 _vercel.zectox.is-a.dev	ZecTox	
 _vercel.zeenathshameena.is-a.dev	alfinakash	
@@ -6551,6 +6603,7 @@ _vercel.zharifahdzikra.is-a.dev	dzzhar
 _vercel.zhongpeng.is-a.dev	amanantant	
 _vercel.zhuang.is-a.dev	Litre-WU	
 _vercel.zhy.is-a.dev	zhy-idk	
+_vercel.ziad.is-a.dev	ziademad02153	
 _vercel.zihadul.is-a.dev	zihadul708	
 _vercel.zilong.is-a.dev	al1103	
 _vercel.zimv.is-a.dev	ZimrionVarethos	
@@ -6642,6 +6695,7 @@ aanu.is-a.dev	Aanu777	216.198.79.1
 aanx.is-a.dev	a2nk	a2nk.github.io
 aaqib.is-a.dev	AaqibShaikh10	216.198.79.1
 aaqif.is-a.dev	aaqifshafi	react-portfolio-ashen-tau.vercel.app
+aaqil.is-a.dev	aaqilmohamedkt	https://aaqil-mohamed-founder-kmb8ja.freebuff.site/
 aar.is-a.dev	UserAAR	cname.vercel-dns.com
 aaraam.is-a.dev	aaraam	aaraam.github.io
 aaraghya.is-a.dev	Aaraghya	216.198.79.1
@@ -7231,6 +7285,7 @@ ahmadshobirin.is-a.dev	ahmadshobirin	ahmadshobirin.github.io
 ahmadwhosecures.is-a.dev	SecureSagaciousGenie	ahmadwhosecures.pages.dev
 ahmadyusuf.is-a.dev	Ahmadusoap	216.198.79.1
 ahmd.is-a.dev	AhmadAmin02	216.198.79.1
+ahmed-abdulsalam.is-a.dev	3bsalam-1	216.198.79.1
 ahmed-elsawy.is-a.dev	ahmed-es-egypt	84.8.108.209
 ahmed-mamdoh.is-a.dev	Ahmed-Mamdoh	216.198.79.1
 ahmed-ouederni.is-a.dev	Ahmed-Ouederni	ahmed-ouederni.github.io
@@ -7259,6 +7314,7 @@ ahmedsaif.is-a.dev	Ahmed112234	custom-domains.chatgpt.site
 ahmedsalem.is-a.dev	ahmed-salem-null	https://ahmed-salem-null.github.io
 ahmedsalih.is-a.dev	as1075076-dev	ahmed-salih-portfolio.pages.dev
 ahmedsamy.is-a.dev	samy2090	185.224.138.205
+ahmedshabaan.is-a.dev	ahmedshabaan7	ahmedshabaan7.github.io
 ahmedsultan.is-a.dev	Ahmedsultan09	216.198.79.1
 ahmedtohamy.is-a.dev	ahmedtohamy1	ahmedtohamy1.github.io
 ahmedx.is-a.dev	AHMED-XMD	76.76.21.21
@@ -7378,6 +7434,7 @@ akash.is-a.dev	CruxCoder7	cruxcoder7.github.io
 akash.js.org		hish.github.io/akashjs
 akashdeepmaity.is-a.dev	akashdeepmaity4	216.198.79.1
 akashgupta.is-a.dev	akashgupta221	https://akashgupta221.github.io/
+akashk.is-a.dev	akashkbuilds-collab	216.198.79.1
 akashkaintura.is-a.dev	UGilfoyle	cname.vercel-dns.com
 akashkr.is-a.dev	akash-1033	akashkr.pages.dev
 akashkumar.is-a.dev	akash-kumar-dev	akashkumar-dev.vercel.app
@@ -7412,6 +7469,7 @@ akileshas.is-a.dev	akileshas	https://akileshas.dev/
 akindukalhan.is-a.dev	akindu-k	akindu-k.github.io
 akira.is-a.dev	cakira	cakira.github.io
 akj.is-a.dev	jakthegr8	jakthegr8.github.io
+akki.is-a.dev	aeeakki	216.198.79.1
 akmal.is-a.dev	rapelista	216.198.79.1
 akmalsyrf.is-a.dev	akmalsyrf	cname.vercel-dns.com
 akomskayode.is-a.dev	kayusjosy-web	kayusjosy-web.github.io
@@ -7446,6 +7504,7 @@ akshaymurali.is-a.dev	AkshayM2503	216.198.79.1
 akshayshetty.is-a.dev	Akshay-Shetty-S	portfolio-2kb.pages.dev
 akshayverma.is-a.dev	Ak-soni2	216.198.79.1
 akshayy.is-a.dev	VUPPALA-AKSHAY	cname.vercel-dns.com
+akshidhan.is-a.dev	Akshidhan	akshidhan-portfolio.pages.dev
 akshit-jain.is-a.dev	akshitjain16	https://akshit-jain.netlify.app/
 akshit.ahuja.js.org		ahuja101992.github.io/akshit.ahuja
 akshit.is-a.dev	akshit23	akshitsharma.netlify.app
@@ -7561,6 +7620,7 @@ alexei.is-a.dev	aleksejmutic	incomparable-lily-229ca6.netlify.app
 alexey.is-a.dev	charmingdisorder	charmingdisorder.github.io
 alexgaming.is-a.dev	alexgamingdev	alexgaming-dev.github.io
 alexis-michell.is-a.dev	Alexis-mish	216.198.79.1
+alexis-palicte.is-a.dev	Alexis20050	216.198.79.1
 alexismaison.is-a.dev	alexis2m	https://alexismaison.com
 alexismansilla.is-a.dev	Dv-del	alexismansilla.vercel.app
 alexjoseph.is-a.dev	alexkjoseph	alexkjoseph.github.io
@@ -7842,6 +7902,7 @@ anakama.is-a.dev	AnakamaTH	anakama-is-a-dev.pages.dev
 analytics.js.org		analyticsjs.github.io/web-analytics
 analytics.juststudio.is-a.dev	justdevw	34.120.54.55
 anamay.is-a.dev	anamaykashiv	anamay.eu.org
+anand.is-a.dev	anancloud821-wq	anancloud821-wq.github.io
 ananda.is-pro.dev	jthweb	ananda-kannan-m.github.io
 anandaikhsan.is-a.dev	anandaikhsan	anandaikhsan.github.io
 anandchoubey.is-a.dev	isitanand	216.198.79.1
@@ -7937,6 +7998,7 @@ angelfhaye.is-a.dev	CheonsaFhaye14	cheonsafhaye14.github.io
 angelgauze.is-a.dev	angelgauze	75.2.60.5
 angeljenifer.is-a.dev	jeniferamal19	angeljeniferportfolio.netlify.app
 angellopomayay.is-a.dev	Angello-Pomayay	angello-pomayay.github.io
+angelo.is-a.dev	itsme-angeloo	216.198.79.1
 angelojoe.is-a.dev	angelojoe20	216.198.79.1
 angelskmkttech.is-a.dev	Angelsk2207	angelsk2207.github.io
 angganix.is-a.dev	angganix	angganix.github.io
@@ -8224,6 +8286,7 @@ apodimsoft.is-a.dev	apodim	75.2.60.5
 apoi2.is-a.dev	apoi1	apoi2.netlify.app
 apoloz.is-a.dev	tolyod	185.185.71.114
 apoorv.is-a.dev	apoorv-https	216.198.79.1
+apoorvjadhav.is-a.dev	Apoorv404	apoorv404.github.io
 apostolis.is-a.dev	ApostolisDim	75.2.60.5
 app.allancoding.is-a.dev	allancoding	dns.allancoding.dev
 app.is-cool.dev	JonathanXDR	
@@ -8451,6 +8514,7 @@ arsa.gyromath.is-a.dev	gyromth	37.46.18.131
 arsal.is-a.dev	ArsalAbbas	216.198.79.1
 arsalan.is-a.dev	uddinArsalan	216.198.79.1
 arsalankhan.is-a.dev	ArsalanKhan-029	216.198.79.1
+arsath.is-a.dev	mohammedarsath-ars	https://mohammed-arsath.vercel.app
 arsdorint.is-a.dev	arsdorintbp2003	arsdorintbp2003.github.io
 arsh.is-a.dev	arshdevx	216.198.79.1
 arshad.is-a.dev	mohammedarshad05	216.198.79.1
@@ -8640,6 +8704,7 @@ asmit.is-a.dev	GoodGuySavitar	cname.vercel-dns.com
 asmitrai.is-a.dev	Asmit-Rai-04	216.198.79.1
 asnct.is-a.dev	asnct	https://asnct_bio.t.me
 aspectly.js.org		jeanisahakyan.github.io/aspectly
+asr-007.is-a.dev	Adhithya070	https://asr-007.taila230f9.ts.net/
 asr.is-a.dev	ashrafmbd08	ashrafmbd08.github.io
 asriel.is-a.dev	AsrieltheGoat	asrielthegoat.github.io
 ass-editor.js.org		jeff-tian.github.io/ass
@@ -8790,10 +8855,12 @@ authentique.is-a.dev	authentiquestudioweb	216.198.79.1
 auto-immutable.js.org		webkrafters.github.io/auto-immutable
 auto-task-doc.js.org		cname.vercel-dns.com
 autoconfig.daveordonio.is-a.dev	DaveOrdonio-0405	mail.hanapjob.com
+autoconfig.lyh.is-a.dev	minhhi3n	mail.lyh.is-a.dev
 autoconfig.stefdp.is-a.dev	Stef-00012	mail.stefdp.com
 autodiscover.auq3l.is-a.dev	l3qua	autodiscover.outlook.com
 autodiscover.daveordonio.is-a.dev	DaveOrdonio-0405	mail.hanapjob.com
 autodiscover.gh0stp4wz.is-a.dev	GH0STP4WZ	mail.gh0stp4wz.is-a.dev
+autodiscover.lyh.is-a.dev	minhhi3n	mail.lyh.is-a.dev
 autodiscover.phucdh0110.localplayer.dev	huanhoahongso3@gmail.com	autodiscover.outlook.com
 autodiscover.stefdp.is-a.dev	Stef-00012	mail.stefdp.com
 autodocs.js.org		bguiz.github.io/autodocs
@@ -9027,6 +9094,7 @@ baidik-chatterjee.is-a.dev	baidik	baidik.github.io
 bailex.is-a.dev	iLionL	216.198.79.1
 baishibo.is-a.dev	bai265272-rgb	bai265272-rgb.github.io
 bakhtiyar.js.org		bakszero.github.io
+balaharish.is-a.dev	balax-24	75.2.60.5
 balaji-sangana.is-a.dev	balaji-sangana	balaji-sangana.github.io
 balaji.is-a.dev	balaji-atoa	portfolio-on-live.vercel.app
 balajipalani.is-a.dev	layyzee	layyzee.github.io
@@ -9104,6 +9172,7 @@ bashir.is-a.dev	bashirbobboi	216.198.79.1
 bashirshandaq.is-a.dev	bashirshandaq	216.198.79.1
 basi.is-a.dev	Basiiii	portfolio-6u1.pages.dev
 basil.is-a.dev	LowSpecCorgi	lowspecorgi.github.io
+basils.is-a.dev	1-basil	3.173.11.126
 basit.is-a.dev	Basit-94	cname.vercel-dns.com
 basitwarsi.is-a.dev	bats15	216.198.79.1
 bassdrum.js.org		malte-wessel.github.io/bassdrum
@@ -9268,6 +9337,7 @@ bhaumik.is-a.dev	VimYoung	https://blog.bhaumik.is-a.dev
 bhavesh-acquaintsoft.is-a.dev	bhavesh-acquaintsoft	bhavesh-acquaintsoft.github.io
 bhavesh-p-patel.is-a.dev	Bhavesh-p-Patel	bhavesh-p-patel.github.io
 bhavesh.is-a.dev	bhaveshlohana	bhaveshlohana.github.io
+bhavishya.is-a.dev	xeonnnn	216.198.79.1
 bhavishya.is-not-a.dev	ghost25112006@gmail.com	164.132.74.251
 bhavy.is-a.dev	bhavyup	216.198.79.1
 bhavya.is-a.dev	bhavyatadvi	bhavya-portfolio-ochre.vercel.app
@@ -9606,8 +9676,10 @@ brevo1._domainkey.alexgaming.is-a.dev	alexgamingdev	b1.alexgaming-is-a-dev.dkim.
 brevo1._domainkey.andrew-b.is-a.dev	AndrewB92	b1.andrew-b-is-a-dev.dkim.brevo.com
 brevo1._domainkey.bteamapp.is-a.dev	bteamapp	b1.bteamapp-is-a-dev.dkim.brevo.com
 brevo1._domainkey.devcoder.is-a.dev	DevCoderMC	b1.devcoder-is-a-dev.dkim.brevo.com
+brevo1._domainkey.djaouad.is-a.dev	djoudad292	b1.djaouad-is-a-dev.dkim.brevo.com
 brevo1._domainkey.fm.is-a.dev	faisalimap	b1.fm-is-a-dev.dkim.brevo.com
 brevo1._domainkey.huyiuminanh.is-a.dev	HuyHuynhQuocGD	b1.huyiuminanh-is-a-dev.dkim.brevo.com
+brevo1._domainkey.kartikpareek.is-a.dev	kartikkparik	b1.kartikpareek-is-a-dev.dkim.brevo.com
 brevo1._domainkey.kishoremuniyasamy.is-a.dev	KishoreXO	b1.kishoremuniyasamy-is-a-dev.dkim.brevo.com
 brevo1._domainkey.kiwu.is-a.dev	staridentity	b1.kiwu-is-a-dev.dkim.brevo.com
 brevo1._domainkey.m1st4ck.is-a.dev	m1st4ck	b1.m1st4ck-is-a-dev.dkim.brevo.com
@@ -9630,8 +9702,10 @@ brevo2._domainkey.alexgaming.is-a.dev	alexgamingdev	b2.alexgaming-is-a-dev.dkim.
 brevo2._domainkey.andrew-b.is-a.dev	AndrewB92	b2.andrew-b-is-a-dev.dkim.brevo.com
 brevo2._domainkey.bteamapp.is-a.dev	bteamapp	b2.bteamapp-is-a-dev.dkim.brevo.com
 brevo2._domainkey.devcoder.is-a.dev	DevCoderMC	b2.devcoder-is-a-dev.dkim.brevo.com
+brevo2._domainkey.djaouad.is-a.dev	djoudad292	b2.djaouad-is-a-dev.dkim.brevo.com
 brevo2._domainkey.fm.is-a.dev	faisalimap	b2.fm-is-a-dev.dkim.brevo.com
 brevo2._domainkey.huyiuminanh.is-a.dev	HuyHuynhQuocGD	b2.huyiuminanh-is-a-dev.dkim.brevo.com
+brevo2._domainkey.kartikpareek.is-a.dev	kartikkparik	b2.kartikpareek-is-a-dev.dkim.brevo.com
 brevo2._domainkey.kishoremuniyasamy.is-a.dev	KishoreXO	b2.kishoremuniyasamy-is-a-dev.dkim.brevo.com
 brevo2._domainkey.kiwu.is-a.dev	staridentity	b2.kiwu-is-a-dev.dkim.brevo.com
 brevo2._domainkey.m1st4ck.is-a.dev	m1st4ck	b2.m1st4ck-is-a-dev.dkim.brevo.com
@@ -9657,6 +9731,7 @@ brianhoffmann.is-a.dev	brnhffmnn	brianhoffmann-de.web.app
 briankiboi.is-a.dev	Briankiboi	briankiboi.github.io
 briankimemia.is-a.dev	BrianKN019	briankimemia.vercel.app
 brianwagura.is-a.dev	Brian-Wagura	brian-wagura.vercel.app
+briciojp.is-a.dev	briciojp	https://github.com/briciojp
 brick-next.js.org		easyops-cn.github.io/brick-next
 brickbox.js.org		prashaxt.github.io/brickbox.js.org
 bricklayer.js.org		ademilter.github.io/bricklayer
@@ -10508,6 +10583,7 @@ construyendotrabajo.js.org		mteyss.github.io/construyendotrabajo
 consultant.js.org		jense5.github.io/consultant
 contact._domainkey.rugveddanej.is-a.dev	rugved-danej	
 contact.ayaan.is-a.dev	ayaandh	ayaandh.github.io
+contact.djaouad.is-a.dev	djoudad292	contact-djaouad-is-a-dev.brand.brevosend.com
 contact.trung.is-a.dev	vuthanhtrung2010	contact-form-9c3.pages.dev
 contentkit.js.org		contentkit-docs.netlify.app
 contex.js.org		donnellan0007.github.io/ContextJS
@@ -10815,6 +10891,7 @@ dair.is-a.dev	ferdair	ferdair-portfolio.pages.dev
 daisseur.is-a.dev	daisseur	daisseur.xyz
 daisukie.is-a.dev	DaisuKiee	216.198.79.1
 daisy.js.org		warengonzaga.github.io/daisy.js
+daiva-fauzani.is-a.dev	mochivated	216.198.79.1
 daiwiik.is-a.dev	daiv09	216.198.79.1
 daki.is-cool.dev	macabalimicooz@gmail.com	daki-dashv2.vercel.app
 daksh.is-a.dev	Daksh-create349	cname.vercel-dns.com
@@ -11181,6 +11258,7 @@ desktop.js.org		throvn.github.io/desktop.js-website
 destfuat.is-a.dev	destfuat	138.2.140.106
 detalk.js.org		detalkjs.netlify.app
 detect-resize.js.org		noderaider.github.io/detect-resize
+detector.is-a.dev	detectorefi-byte	detectorefi.pages.dev
 detector.js.org		blackmirror1980.github.io/detector-js
 deterministic.js.org		nodeguy.github.io/Deterministic.js
 detox-in.is-a.dev	Anshulpj12	anshulpj12.github.io
@@ -11269,6 +11347,7 @@ devops-kb.is-a.dev	zlodey321	2.27.42.178
 devops.renatosilva.is-a.dev	blaustaim-hue	devs-renatosilva.netlify.app
 devpatel.is-a.dev	yourtechnicaldeveloper	yourtechnicaldeveloper.github.io
 devpulse.is-a.dev	ComradeMohan	75.2.60.5
+devraws.is-a.dev	rawsdev777	rawsdev777.github.io
 devrishi.is-a.dev	GodRishi	6fd550c56fe1dd84.vercel-dns-017.com
 devrs.is-a.dev	rishabhprasad-12	216.198.79.1
 devs.renatosilva.is-a.dev	blaustaim-hue	75.2.60.5
@@ -11304,6 +11383,7 @@ dgs.is-a.dev	victorydawn	mydgs.pages.dev
 dh.is-a.dev	sigmaaboyy123	apex-loadbalancer.netlify.com
 dhairya.is-a.dev	Dhairya3391	pow.noobokay.me
 dhairyadarji.is-a.dev	Dhairya0707	dhairya-rosy.vercel.app
+dhakaworld.mamunhossen.is-a.dev	mamun-q	mamun-q.github.io
 dhananjay-wagh.is-a.dev	dhananjay-wagh	cname.vercel-dns.com
 dhananjay.is-a.dev	Dhananjay2799	216.198.79.1
 dhananjaypatil.is-a.dev	dhananjay8	dhananjay8.github.io
@@ -11399,6 +11479,7 @@ digest.js.org		cname.vercel-dns.com
 diggy.is-a.dev	xDiggy	75.2.60.5
 digidenone.is-a.dev	digidenone	129.213.151.29
 dignity.js.org		jose-compu.github.io/dignity.js
+digvijay.is-a.dev	digvijaysingh10	216.198.79.1
 diid.is-a.dev	VishnuramAK	
 dij.is-a.dev	iDigitalFlame	https://github.com/iDigitalFlame
 dikhyant-satapathy.is-a.dev	dikhyantsatpathy-ui	portfolio-website-eight-rouge-77.vercel.app
@@ -12046,6 +12127,7 @@ elias.is-a.dev	eliaskernel	eliaskernel.github.io
 elias.is-not-a.dev	elias@codity.net	76.76.21.21
 elie.is-a.dev	Elicopter78	elie-0msc.onrender.com
 elijah.is-a.dev	ejaymedia	ejaymedia.github.io
+elijah2006.is-a.dev	zhuchuhan1522-spec	zhuchuhan1522-spec.github.io
 elijah629.is-amaz.ing		
 elijon.is-a.dev	ElijonNikoliqi	elijonnikoliqi.github.io
 elinka94.maseblog.is-a.dev	MaseDev33	sendgrid.net
@@ -12688,6 +12770,7 @@ fill100.js.org		matteobruni.github.io/fill100
 fillipe.is-a.dev	Captain-not-so-obvious	captain-not-so-obvious.github.io
 filmflu.is-a.dev	dherediat97	https://film-flu.web.app/
 filter.js.org		mg98.github.io/filter.js
+finalfiks.is-a.dev	DRAVI0N	dravi0n.github.io
 finalfsy.is-a.dev	Final-FSY	final-fsy.github.io
 finance.js.org		financejs.github.io/finance.js
 financial.js.org		financialjsorg.netlify.app
@@ -12735,6 +12818,7 @@ fit-mcp.veronne2010.is-a.dev	veronne2010	7efb2d5ee055d77a.vercel-dns-017.com
 fit.ferencpalos.is-a.dev	palosferi	188.6.5.56
 fitbit-health-sync.is-a.dev	ya49c4c8e7rbk	ya49c4c8e7rbk.github.io
 fitrahmunir.is-a.dev	fitrahfm	fitrahmunir.pages.dev
+fitspyder.is-a.dev	Spyder122	spyder122.github.io
 five.js.org		jackdcrawford.github.io/five
 fizzyjamal.is-a.dev	MohamadAfizi	fizzyjamal.site
 fjavierlh.is-a.dev	fjavierlh	fjavierlh.github.io
@@ -12860,6 +12944,7 @@ fortune.js.org		fortunejs.github.io/fortune
 forums.clidewoodrealm.localplayer.dev	maragidevelopments@gmail.com	185.31.40.16
 fosspwa.js.org		foss-pwa.github.io/app-store
 foundex.mayanksingh.is-a.dev	MAYANK7554	c9b8e218b9cec702.vercel-dns-017.com
+foundrybell.is-a.dev	FoundryBell	https://foundrybell.itch.io
 fourjuaneight.is-a.dev	fourjuaneight	https://juanvillela.dev
 fourmiles.is-a.dev	sixseries	216.198.79.1
 fov.js.org		animafps.github.io/fov-utilities
@@ -13727,6 +13812,7 @@ happy.js.org		e24.github.io/happy
 haqeemslhn.is-a.dev	julap99	cname.vercel-dns.com
 harada.is-a.dev	iamharada	https://iamharada.github.io/
 harajyotisaloi.is-a.dev	harajyotisaloi	216.198.79.1
+haraldurs.is-a.dev	haraldurs-boop	185.199.108.153,185.199.109.153,185.199.110.153,185.199.111.153
 harcic.is-a.dev	HarcicYang	harcicyang.github.io
 hardik-chandan.is-a.dev	hardik-chandan	hardik-chandan.github.io
 hardik.is-a.dev	hndrd0	hndrd0.github.io
@@ -13980,6 +14066,7 @@ herkura.is-a.dev	herkura	herkura.github.io
 herlen.is-a.dev	jebastinherlen	herlen-portfolio.vercel.app
 hermos.is-a.dev	WFekik	wfekik.github.io
 hero.is-a.dev	heropj	https://heroportfolio-two.vercel.app/portfolio
+heroboosts.is-a.dev	Cybergh1	216.198.79.1
 heroku.js.org		gary50613.github.io/herokuapi.js
 heroprotagonist.is-a.dev	carafelix	carafelix.github.io
 herr-richard.is-a.dev	Herr-Richard	dev3.ponfey.com
@@ -13999,6 +14086,7 @@ hey.reaver.is-a.dev	playreaver	75.2.60.5
 heyaarav.is-a.dev	Aarav-07	216.198.79.1
 heyaxo.is-a.dev	Verygafanhot	axothelion.crabdance.com
 heygaurav.is-a.dev	Gaurav7974	216.198.79.1
+heyimfuaad.is-a.dev	fuaadabdullah	216.198.79.1
 heykakaa.is-a.dev	Omkar-Kubal	216.198.79.1
 heykarthik.is-a.dev	Karthikeyan10022003	216.198.79.1
 heykunal.is-a.dev	kunal2801	heykunal.pages.dev
@@ -14040,6 +14128,7 @@ hilmi.is-a.dev	hilmikt	cname.vercel-dns.com
 hilo.js.org		erikroyall.github.io/hilo
 hilo3d.js.org		hiloteam.github.io/Hilo3d
 him-sharma.is-a.dev	himshxrmx	216.198.79.1
+himanshi.is-a.dev	himanshii-dev	216.198.79.1
 himanshu-hegde.is-a.dev	HimanshuHegde	cname.vercel-dns.com
 himanshu.is-a.dev	HIMU-2001	himu-2001.github.io
 himanshu1.is-a.dev	himanshuclub88	185.199.108.153,185.199.109.153,185.199.110.153,185.199.111.153
@@ -14078,6 +14167,7 @@ hiren.js.org		hiren2001.github.io/hiren.js.org
 hiro-emulator.maxlhy0424.is-a.dev	MaxLHy0424	cname-china.vercel-dns.com
 hiruy.is-a.dev	HiruyWorku	216.198.79.1
 hirving.is-a.dev	Samuel-Chuku	samuel-chuku.github.io
+hisab.mamunhossen.is-a.dev	mamun-q	mamun-q.github.io
 hishitmoolya.is-a.dev	HishitMoolya	216.198.79.1
 hit.is-a.dev	HitTajpara	hittajpara.github.io
 hitamjahat.is-cool.dev	hitamjahat1@gmail.com	
@@ -14101,6 +14191,7 @@ hje.js.org		compositejs.github.io/hje
 hjm.js.org		0x3st.github.io/hjm
 hjr.is-a.dev	hongjr03	hongjr03-github-io.vercel.app
 hjun1052.is-a.dev	hjun1052	75.2.60.5
+hk-road-floodfill.jt257.is-a.dev	JustinTse257	hk-road-floodfill.pages.dev
 hk.is-a.dev	ericsia	sga.domcloud.co
 hk.js.org		akura-co.github.io/hk
 hkamran.is-a.dev	hkamran80	https://hkamran.com/?ref=isadev
@@ -14228,6 +14319,7 @@ hs.oolab.is-a.dev	ncu-oolab	140.115.59.177
 hs.r2turntrue.is-a.dev	R2turnTrue	219.241.14.3
 hsaii.is-a.dev	Kubonagisaa	Kubonagisaa.github.io
 hscroll-slider.js.org		evgeniymukhamedjanov.github.io/hscroll-slider
+hshkoukani.is-a.dev	Hasan-Shkoukani	cname.vercel-dns.com
 hsiaoyi0504.js.org		hsiaoyi0504.github.io
 hsinyau.is-a.dev	hsinyau	75.2.60.5
 hsn.is-a.dev	hasan-bro-coder	hasanur.vercel.app
@@ -14258,6 +14350,7 @@ hubo.js.org		huvboo.github.io
 huchu.is-a.dev	huchu19	cname.vercel-dns.com
 hudson.is-a.dev	Hudson-Liu	hudson-liu.github.io
 hudsongraeme.is-a.dev	hudsongraeme	hudsongrae-me.pages.dev
+huduoduo.is-a.dev	JOJO-827	custom-domains.chatgpt.site
 hugo-syarof.is-a.dev	HugoIrfenz	216.198.79.1
 hugo.is-a.dev	hugorplobo	hugorplobo.github.io
 hugodenari.is-a.dev	hugodenaridev	216.198.79.1
@@ -14280,6 +14373,7 @@ hunkaa.is-not-a.dev	hungndatwork@gmail.com	34.102.250.126
 hunterx.is-a.dev	mahmoudagwa501	216.198.79.1
 hurry.is-a.dev	w3275153832	w3275153832.github.io
 husammek.is-a.dev	Hus-Mek	hus-mek.github.io
+husen.is-a.dev	husengs7	https://main.d3n17hvqfq3ybj.amplifyapp.com
 huseyinyildiz.is-a.dev	yildiz-huseyin	yildiz-huseyin.github.io
 hush010.is-a.dev	hush010	enochdesigns.framer.website
 huskynarr.is-a.dev	huskynarr	huskynarr.github.io
@@ -14527,6 +14621,7 @@ imcvampire.js.org		cname.vercel-dns.com
 imd.is-a.dev	imadboy89	20.101.44.225
 imeme.js.org		svenmeister.github.io/imeme.js.org
 imeshsan2008.is-a.dev	imeshsan2008	imeshsan2008.github.io
+img.contact.djaouad.is-a.dev	djoudad292	contact-djaouad-is-a-dev.img.brand.brevosend.com
 img.em.saqin.is-a.dev	SaqinNoor	em-saqin-is-a-dev.img.brand.brevosend.com
 img.glitched-da-kitty-cat.is-a.dev	GlitchedDaKittyCatSchoolaccount	imagehostdomain.guns.lol
 img.juststudio.is-a.dev	justdevw	185.199.108.153,185.199.109.153,185.199.110.153,185.199.111.153
@@ -14575,7 +14670,7 @@ indexyh.is-a.dev	HY-dome	hy-dome.github.io
 indie.js.org		indie-org.github.io/indie
 indiedev.is-a.dev	utkarshIsAProgrammer	cname.vercel-dns.com
 indirect-b.is-a.dev	indirect-b	indirect-b.github.io
-indium114.is-a.dev	indium114	codeberg.page
+indium114.is-a.dev	indium114	indium114.pages.dev
 indra87g.is-a.dev	indra87g	indra87g-website.pages.dev
 indradeep.is-a.dev	Screechin03	screechin03.github.io
 indrajithbandara.is-a.dev	indrajithbandara	185.199.108.153,185.199.109.153,185.199.110.153,185.199.111.153
@@ -14960,6 +15055,7 @@ jargon.js.org		hugogiraudel.github.io/SJSJ
 jarif.is-a.dev	ikramhossainkhanjarif-ops	ikramhossainkhanjarif-ops.github.io
 jaris.is-a-fullstack.dev	rishavdas494@gmail.com	13.201.11.67
 jariullah.is-a.dev	mohdjariullah	mohdjariullah.github.io
+jarjis.is-a.dev	Jarjis-Alam	jarjis-alam.github.io
 jarretlabs.is-a.dev	TheJarret084	thejarret084.github.io
 jarvis.is-a.dev	GuillerJr	216.198.79.1
 jarvis.is-cool.dev	hemantyou001@gmail.com	jarvisapk.infinityfreeapp.com
@@ -15031,6 +15127,7 @@ jayme.is-a.dev	JaymeFrancis	216.198.79.1
 jayrabari.is-a.dev	JayRabari17	216.198.79.1
 jayraj.is-a.dev	kyoichishido	kyoichishido.github.io
 jayrajapure03.is-a.dev	jayrajapureawsacc	98.83.113.149
+jaysheel.is-a.dev	J4ysh33l	j4ysh33l.github.io
 jayveeballesteros.is-a.dev	jayveeballesteros	216.198.79.1
 jayyan.is-a.dev	mrxcept1on	216.198.79.1
 jayzou.js.org		jayzou.github.io
@@ -15166,7 +15263,7 @@ jic0.is-a.dev	mohamedalhajji	162.159.143.30,172.66.3.26
 jidan.is-a.dev	jidanmaharjan	76.76.21.21
 jie.is-a.dev	jiewong42	4f338ccf.jie.is-a.dev.dnsoe3.com
 jielu.is-a.dev	Lucas-cs11	121.40.218.120
-jifeng.is-a.dev	Yangchengen-hub	43.226.36.77
+jifeng.is-a.dev	Yangchengen-hub	jifeng-cn.pages.dev
 jigar.is-a.dev	drone911	https://www.github.com/drone911
 jigarbhoye.is-a.dev	jigarbhoye04	216.198.79.1
 jigen-ohtsusuki.is-a.dev	Jigen-Ohtsusuki	jigen-ohtsusuki.github.io
@@ -15345,6 +15442,7 @@ jonnynl.js.org		shirajuki.github.io/jonnynl
 jonstonchan.js.org		jonstonchan.gitlab.io
 jonv.is-a.dev	jonnymexican	jonnymexican.github.io
 joon.is-a.dev	teiresias22	teiresias22.github.io
+joostlean.is-a.dev	JoostLean	85.155.176.87
 joox.is-a.dev	joox10	joox-4gw.pages.dev
 jooyas.is-a.dev	sayoojmandodi	185.199.108.153,185.199.109.153,185.199.110.153,185.199.111.153
 joplay.is-cool.dev	Joplayyt@proton.me	joplay.xyz
@@ -15421,6 +15519,7 @@ jpgomz.is-a.dev	jpgomz	jpgomz.github.io
 jprx.is-a.dev	claracare101-prog	claracare101-prog.github.io
 jpvc.is-a.dev	vcjpierre	75.2.60.5
 jqseph.is-a.dev	broseph9972	broseph9972.github.io
+jqvk50z.is-a.dev	jqvk50z	jqvk50z-home.pages.dev
 jretamal.is-a.dev	jretamal	https://jretamal.cl
 js-fixerr.js.org		anujsinghwd.github.io/js-fixerr
 js-labs.js.org		cname.vercel-dns.com
@@ -15467,6 +15566,7 @@ jstyle.js.org		lxhom.github.io/jstyle
 jsu.js.org		jsutils.pages.dev
 jsx2html.js.org		maddouri.github.io/jsx2html
 jsxcad.js.org		jsxcad.github.io
+jt257.is-a.dev	JustinTse257	jt257-portfolio.pages.dev
 jtuluve.is-a.dev	jtuluve	cname.vercel-dns.com
 ju.is-a.dev	seojuyn	216.198.79.1
 juan-morales.is-a.dev	Juanmorales1810	juan-morales.vercel.app
@@ -15556,6 +15656,7 @@ justinianus.is-a.dev	Justinianus2001	justinianus2001.github.io
 justinpoli.is-a.dev	bon3head	cname.vercel-dns.com
 justinsg.is-a.dev	j7722685-bit	j7722685-bit.github.io
 justinsuarez.is-a.dev	zjsuarez	216.198.79.1
+justintse257mtr-server-web.jt257.is-a.dev	JustinTse257	justintse257mtr-server-web.pages.dev
 justjob.is-a.dev	FWEEaaaa1	128.204.223.115
 justrun.is-a.dev	TheJustRun	justrun-43w.pages.dev
 juststudio.is-a.dev	justdevw	185.199.108.153,185.199.109.153,185.199.110.153,185.199.111.153
@@ -15589,6 +15690,7 @@ jzitnik.is-a.dev	JZITNIK-github
 jznctt.is-a.dev	ncttjz	ncttjz.github.io
 k.is-a.dev	MaskDuck	
 k.j.i.h.g.f.e.d.c.b.a.is-a.dev	FufuUwU	https://bwah.dev
+k00ky.is-a.dev	k00kyBoss	75.2.60.5
 k0d1r.is-a.dev	k0d1r	k0d1r.github.io
 k1f.is-a.dev	2025studentdev	hexobloge2147.pages.dev
 k3n.is-a.dev	zucloak	76.76.21.21
@@ -15711,6 +15813,7 @@ karl.js.org		focused-bassi-cc0eff.netlify.app
 karl95.is-a.dev	Karel95	75.2.60.5
 karlcabasagan.is-a.dev	KarlCabasagan	216.198.79.1,64.29.17.1
 karlows.is-a.dev	karlowsmorris	karlowsmorris.github.io
+karlroque.is-a.dev	Drinergy	75.2.60.5
 karlroxas.is-a.dev	karlroxas21	karlroxas21.github.io
 karolina-and-ryan.js.org		mockturtlesoup.github.io/karolina-and-ryan
 karsh.is-a.dev	utk-dwd	216.198.79.1
@@ -15745,6 +15848,7 @@ karwan.is-a.dev	KarwaN001	216.198.79.1
 karyam.is-a.dev	F0RREALTHO	216.198.79.1
 kasfy.js.org		kasfy.github.io/kasfy.js.org
 kashif-kadri.is-a.dev	kashif-kadri	https://kashif-kadri.github.io
+kashif.is-a.dev	kashifahmed-dev	216.198.79.1
 kashifshafiq.is-a.dev	space-trucker	kashif-shafiq.com
 kashishrastogi.is-a.dev	kashishrastogii-hub	75.2.60.5
 kasi.is-a.dev	KasiDEVX	75.2.60.5
@@ -16047,6 +16151,7 @@ kitsy.rituraj.is-a.dev	imxade	cname.vercel-dns.com
 kitty.is-a.dev	blindkitty	blindkitty.pages.dev
 kittyneverdies.is-a.dev	kittyneverdies	kittyneverdies.github.io
 kityee.is-a.dev	Kityee-ee	cname.vercel-dns.com
+kiuhip.is-a.dev	kiuhip	216.198.79.1
 kivostudio.is-a.dev	kivostudioo-alt	216.198.79.1
 kiwi.is-a.dev	imdakiki	kikisdevelopment.github.io
 kiwidocs.js.org		arguiot.github.io/KiwiDocs
@@ -16368,6 +16473,7 @@ labs.js.org		cname.vercel-dns.com
 labs.riccardo.is-a.dev	riccardodebellini	riccardodebellini.github.io
 labs.rookieaadi.is-a.dev	aaditya-dakhore	83ffe4c08a9d9ed1.vercel-dns-017.com
 labui.js.org		ztl-uwu.github.io/Lab-Design-Guide
+lackoy.is-a.dev	lackoy	216.198.79.1,64.29.17.1
 lacky.is-a.dev	LackyPal	lackypal.github.io
 lad.js.org		ladjs.github.io/lad
 laeswo.is-a.dev	laeswo	216.198.79.1
@@ -16426,6 +16532,7 @@ lang.is-not-a.dev		lan700ng.github.io
 lang.js.org		iso-639.github.io/language-code
 langpack.js.org		compositejs.github.io/langpack
 languages.js.org		rsamaium.github.io/Languages
+langyou.is-a.dev	TikenNova88	langyou-home.pages.dev
 lanh.is-a.dev	lanhhoang	216.198.79.1
 lanye.js.org		lanye.github.io
 lanzclintonv.is-a.dev	lanzclintonv	216.198.79.1
@@ -16920,6 +17027,7 @@ lucio.is-a.dev	alanlau8942-png	alanlau8942-png.github.io
 luciusktam.is-a.dev	luciusktam	https://luciusktam.github.io/
 luck.is-a.dev	Lucking1623	lucking1623.github.io
 lucky.is-a.dev	lucasyork233	yblog-cpi.pages.dev
+luckycc.is-a.dev	luckycharliecc	luckycharliecc.github.io
 luckygampro.is-a.dev	luckygamproXD	216.198.79.1
 lucvuro.is-a.dev	lucvuro	my-portfolio-v2-iota.vercel.app
 lucy.is-a.dev	lrmn7	hai-lucy.github.io
@@ -17010,6 +17118,7 @@ lyap.js.org		lyapjs.github.io
 lychee.js.org		cookiengineer.github.io/lycheeJS-website
 lycoris.is-a.dev	lycorissss	septyo-adi-dwi-putra.vercel.app
 lyf.is-a.dev	h-lyf	mizuki-d7j.pages.dev
+lyh.is-a.dev	minhhi3n	152.69.217.106
 lyhoana.is-a.dev	lyhoana	lyhoana.github.io
 lyhor.is-a.dev	hienglyhor	hienglyhor.github.io
 lym.is-a.dev	valentinsacco	
@@ -17021,6 +17130,7 @@ lyrexo.is-a.dev	LyrexoNet	https://lyrexo.net
 lyrix.js.org		lyrixjs.github.io/lyrix
 lyte3075.is-a.dev	Lyte3075	lyte3075.github.io
 lytwest.is-a.dev	Lytwest	lytwest.github.io
+lyu.is-a.dev	lvbaoxin	lvbaoxin.github.io
 lyubo.is-a.dev	impzero	https://github.com/impzero
 lyxtem.is-a.dev	Lyxtem	lyxtem.vercel.app
 lyz.js.org		lihawhaw.github.io/lyzjs
@@ -17189,6 +17299,7 @@ mail.krunch.is-a.dev	RadioactivePotato
 mail.lexiz.is-a.dev	lexizuchenna	
 mail.lumix.is-a.dev	o-lumix	
 mail.lver.is-a.dev	lverx	
+mail.lyh.is-a.dev	minhhi3n	152.69.217.106
 mail.maragi.is-cool.dev	maragidevelopments@gmail.com	185.31.40.24
 mail.mcwk1987.is-a.dev	mcwk1987	
 mail.minmit.is-a.dev	MinMitCoder	
@@ -17222,8 +17333,10 @@ mail.zurai02.is-a.dev	zurai02	https://zurai02.is-a.dev
 mailbox.js.org		vsdparibas.github.io/mailboxjs-doc
 mailcast._domainkey.maximusmaxxxdev.is-a.dev	MaximusMaxxx	dkim.mailcast.io
 mailcast2._domainkey.maximusmaxxxdev.is-a.dev	MaximusMaxxx	dkim2.mailcast.io
+maile666.is-a.dev	maile666	maile666.github.io
 mailjet._2401ebf4.zxyandreay.is-a.dev	zxyandreay	
 mailjet._dae36083.wren-sunfish.is-a.dev	wren-sunfish	
+mailjet._domainkey.djaouad.is-a.dev	djoudad292	
 mailjet._domainkey.wren-sunfish.is-a.dev	wren-sunfish	
 mailjet._domainkey.zxyandreay.is-a.dev	zxyandreay	
 mailru._domainkey.biblionest.is-local.org	biblionest@gmail.com	
@@ -17656,6 +17769,7 @@ mc.n0rule.is-a.dev	N0rule	152.70.172.53
 mc.neonsmp.is-a.dev	Ne0nt1	147.185.221.19
 mc.nyannix.is-a.dev	nixpanqueca	147.185.221.213
 mc.okurka.is-local.org	kontact@weatherscout.zone.id	130.162.253.35
+mc.padawan985.is-a.dev	Padawan986	147.185.221.221
 mc.pig.is-a.dev	ipigtw	34.81.149.229
 mc.russel.is-a.dev	wrestle-R	4846b028f928b41b.vercel-dns-017.com
 mc.russeldanielpaul.is-a.dev	wrestle-R	4846b028f928b41b.vercel-dns-017.com
@@ -17806,6 +17920,7 @@ mer.is-a.dev	zM-e-R	zm-e-r.github.io
 meraj.is-a.dev	haXorFalcon	216.198.79.1
 mercenary.is-a.dev	Beta-GitUser	beta-gituser.github.io
 mercier-thomas.is-a.dev	tashom11	216.198.79.1
+mercurieus.is-a.dev	Mercurieus	mercurieus.github.io
 mercury.js.org		henryqw.github.io/mercury
 meredan.is-a.dev	Meredan	https://main.dgm5gmlgmn4xs.amplifyapp.com
 merely.is-a.dev	MerelyMiserable	merelymiserable.github.io
@@ -17872,7 +17987,7 @@ micah.is-a.dev	micahlt	https://micahlindley.com
 micahb.is-a.dev	BreretonCodez	https://micahb.net
 micanto.js.org		micanto-music.github.io/micanto
 michael.is-a.dev	heresoidontgetfined	staticroute-dev.pages.dev
-michaelbanucu.is-a.dev	MBanucu	https://phone-router-phone.taila03a31.ts.net
+michaelbanucu.is-a.dev	MBanucu	michaelbanucu.pages.dev
 michaelfarah.is-a.dev	michael-farah	199.36.158.100
 michaelfarnik.js.org		michaloslav.github.io/MichaelFarnik
 michaeljndueso.is-a.dev	Jevmis	jevmis.github.io
@@ -17917,6 +18032,7 @@ miguelreis.is-a.dev	MiguelReisB	75.2.60.5
 miguelsole.is-a.dev	Msole18	75.2.60.5
 miguelsr.js.org		miguelsr.github.io
 mihir-patel-agc.is-a.dev	mihir-patel-agc	mihir-patel-agc.github.io
+mihir-udupa.is-a.dev	Mihir611	216.198.79.1
 mihirgoswami.is-a.dev	mihir2006	cname.vercel-dns.com
 mihsan.is-a.dev	mihsanalam	mihsan-portfolio.vercel.app
 mijhwang.is-a.dev	mijHwang	minj-wrkbnch-1.onrender.com
@@ -18100,6 +18216,7 @@ mkishore.is-a.dev	mkishoredev	216.198.79.1
 mlsend2._domainkey.aditia.is-a.dev	aditia-dev	mlsend2._domainkey.mailersend.net
 mlsend2._domainkey.paperbazaar.is-local.org	ibrahim@i.is-a.dev	mlsend2._domainkey.mailersend.net
 mm-55.is-a.dev	thar1979	mm-55.pages.dev
+mm-rakib.is-a.dev	Rakibul1217	216.198.79.1
 mm.js.org		1ocalhost.github.io/mm
 mma.is-a.dev	mohamed2394	medjabri.com
 mmjmanav.is-a.dev	manavmj5ckmbvm-stack	185.199.108.153,185.199.109.153,185.199.110.153,185.199.111.153
@@ -18184,6 +18301,7 @@ mohamed0x1.is-a.dev	Mohamed0Hussein	https://portofolio-sigma-eosin-17.vercel.app
 mohamedamine.is-a.dev	mohamedamineelabidi	216.198.79.1
 mohamedaty.is-a.dev	aty99	aty99.github.io
 mohamedayad.is-a.dev	Muhammed-Ayad	185.199.108.153,185.199.109.153,185.199.110.153,185.199.111.153
+mohamedbelmaizi.is-a.dev	its-Medd	its-medd.github.io
 mohamedbishr.is-a.dev	MohamedWaelBishr	https://mohamed-bishr.vercel.app/
 mohamedboughariou.is-a.dev	Mohamedbg23	mohamed-oci-main.duckdns.org
 mohamedco-de.is-a.dev	Mohamedco-de	mohamedco-de.github.io
@@ -18406,6 +18524,7 @@ mrkonnichi.is-cool.dev	domain.dwelling846@aleeas.com	mrkonnichi.github.io
 mrlmarques.is-a.dev	MrlMarques	murilo-marques.pages.dev
 mrm.js.org		mrmjs.netlify.app
 mrmalvic.is-a.dev	MrMalvic	216.24.57.1
+mrmohammad.is-a.dev	mrmohammad-dev	mrmohammad-dev.pages.dev
 mrn.js.org		binggg.github.io/mrn
 mrparaiso.is-a.dev	MarckRamon	216.198.79.1
 mrphatom.is-a.dev	mrphatom	mrphatom.onrender.com
@@ -18423,6 +18542,7 @@ mrz.is-a.dev	rzepeckim	mrz-6fu.pages.dev
 mrzamzam.is-a.dev	mursalin-decen	216.198.79.1
 ms22.is-a.dev	MishraShardendu22	216.198.79.1
 msafwan.is-a.dev	Msafwn	cname.vercel-dns.com
+msaifali.is-a.dev	Dare-MSA	cname.vercel-dns.com
 msaleh.is-a.dev	MohamedSaleh2005321	my-portofolio-psi-dusky-28.vercel.app
 msalmanrafadhlih.is-a.dev	msalmanrafadhlih	msalmanrafadhlih.github.io
 msb-tag.is-a-fullstack.dev	t.duchow10@Gmail.com	134.255.218.204
@@ -18440,6 +18560,7 @@ msp430.js.org		mazko.github.io/MSP430.js
 msrsakibur.is-a.dev	msrofficial	cname.vercel-dns.com
 mt-link.neisser.is-a.dev	neisserdev	t.mailtrap.live
 mt93.neisser.is-a.dev	neisserdev	smtp.mailtrap.live
+mta-sts.lyh.is-a.dev	minhhi3n	mail.lyh.is-a.dev
 mta-sts.mail.zurai02.is-a.dev	zurai02	185.199.108.153,185.199.109.153,185.199.110.153,185.199.111.153
 mta-sts.zurai02.is-a.dev	zurai02	185.199.108.153,185.199.109.153,185.199.110.153,185.199.111.153
 mta._domainkey.manasyadav.is-a.dev	rookiecoder910	ojs2auqavtwvmuyzmebwclnuedvdyhqq5coefifbas6jgpqyqbgq.dkim.maileroo.app
@@ -18510,6 +18631,7 @@ muis.is-a.dev	Charmingdc	216.198.79.1
 muiz.is-a.dev	mmuizahmed	muizportfolio.pages.dev
 mujahid.is-a.dev	Shield-Jaguar	shield-jaguar.github.io
 mujeebadebowale.is-a.dev	Kaydayo	kaydayo.github.io
+mujian.is-a.dev	llh5367	mujian-5sv.pages.dev
 mujin.js.org		mujin669.github.io
 mujtaba.is-a.dev	M-Mujtabamunner	216.198.79.1
 mujtabaaly.is-a.dev	SyedMujtabaAly	syedmujtabaaly.github.io
@@ -18529,6 +18651,7 @@ multiverse.ashishbhoure.is-a.dev	ashishbhoure	multiverse-9nv.pages.dev
 multiversus.js.org		cname.vercel-dns.com
 mulugeta.is-a.dev	muleA	216.198.79.1
 muly.is-a.dev	mulyoved	216.198.79.1,64.29.17.1
+munchar.eminom.is-a.dev	MightyOm	mightyom.github.io
 muneebulhassan.is-a.dev	muhammadhaad	cname.vercel-dns.com
 munei.is-a.dev	sijiyu521	47.93.86.70
 munir.is-a.dev	munirsiddiqui54	cname.vercel-dns.com
@@ -18542,6 +18665,7 @@ murajaah.js.org		mzaini30.github.io/murajaah-js
 muralikrishna.is-a.dev	muralimallela	76.76.21.21
 murbxp.is-a.dev	MurbX	216.198.79.1
 murdi.is-a.dev	murdialthaf	portfolio-3f663.web.app
+mure.is-a.dev	misikyG	https://misiky.netlify.app
 murguy.is-a.dev	keepurspiritbruv	216.198.79.1
 murilo.is-a.dev	Murilo013	216.198.79.1
 murky.is-pro.dev	r0ckmix	80.92.205.85
@@ -19166,7 +19290,7 @@ niloy.is-a.dev	human-netizen	216.198.79.1
 niloyahsan.is-a.dev	niloyahsan1	niloyahsan1.github.io
 nils.is-a.dev	TheNoim	https://noim.io
 nilshogberg.is-a.dev	Nimaho71	nilshogberg.vercel.app
-nima.is-a.dev	herbert-kara	https://parspardis.is-a.dev
+nima.is-a.dev	herbert-kara	parspardis.pages.dev
 nima.js.org		nimaw.github.io
 nimantha.is-a.dev	Nimantha-Perera	nimanthaperera.web.app
 nimesh.is-a.dev	NimeshXTV	216.24.57.1
@@ -19192,6 +19316,7 @@ niplayer.js.org		niyuancheng.github.io/NiPlayerDocs
 nipul-bhogayat.is-a.dev	nipul-bhogayat	nipul-bhogayat.github.io
 nipulyansith.is-a.dev	nipulyansith	216.198.79.1
 nipun.is-a.dev	sanszerif	216.24.57.1
+nipundilshan.is-a.dev	KAMA1007	kama1007.github.io
 nipuni.is-a.dev	nipunigamage	nipuni.pages.dev
 niqi.is-a.dev	nicopoore	216.198.79.1
 niraj.is-a.dev	NirajShr3stha	129.154.246.82
@@ -19244,7 +19369,7 @@ nithishkumar.is-a.dev	NithishK-boop	16.112.15.94
 nithitsuki.is-a.dev	nithitsuki	https://www.nithitsuki.com/
 nitin-kumar.is-a.dev	Its-Nitin	216.198.79.1
 nitin.is-a.dev	chess10kp	nitinwebsite-bde4d.web.app
-nitindaswani.is-a.dev	nitindaswani	https://nitindaswani.pythonanywhere.com/
+nitindaswani.is-a.dev	nitindaswani	216.24.57.1
 nitink.is-a.dev	NitinKosuru	nitink.pages.dev
 nitinsapre.is-a.dev	NitinSapre	nitinsapre.github.io
 nitinsinghportfolio.is-a.dev	codenitinsingh	76.76.21.21
@@ -19314,6 +19439,7 @@ nomhoy.is-a.dev	zzz86226-lab	zzz86226-lab.github.io
 nomic.js.org		basicer.github.io/nomic.js-ui
 nomini.js.org		nonnorm.github.io/nomini
 nomuraya.is-a.dev	shimajima-eiji	nomuraya-games.pages.dev
+nomustify.is-a.dev	angga0x3	angga0x3.github.io
 nono.is-a.dev	GuilhermeNono	216.198.79.1
 nonograms.talinsharma.is-a.dev	TalinTheDev	talinthedev.github.io
 nonomino.is-a.dev	nonomino	nonomino.pages.dev
@@ -19384,6 +19510,7 @@ nougat.js.org		nougatlang.github.io
 nouh.is-a.dev	NouhKhouyi	nouhkhouyi.pages.dev
 nouman-rana.is-a.dev	muhammadnoumandev4	216.198.79.1
 noumansaeed.is-a.dev	NoumanSaeed03	216.198.79.1
+nour.is-a.dev	nour2007ah	https://nour.novsim.workers.dev
 noureddine-oubraim.is-a.dev	noureddine-oubraim	216.198.79.1
 noureddinefatimi.is-a.dev	noureddineFatimi	216.198.79.1
 nourin.is-a.dev	nourinawadd	89.168.117.165
@@ -19693,6 +19820,7 @@ opott.is-pro.dev	opott
 oppara.is-a.dev	oppara	oppara.tv
 optimizeglb.js.org		cname.vercel-dns.com
 opycep.kkishor.is-a.dev	kkishor2412-hue	custom-domains.chatgpt.site
+orandog.is-a.dev	Orangaigai	orangaigai.github.io
 orangc.is-a.dev	orangci	https://orangc.net
 orange.is-a.dev	orangci	https://orangc.net
 orangeleaf36.is-a.dev	OrangeLeafDev	orangeleafdev.github.io
@@ -19839,7 +19967,7 @@ palimpsest.is-a.dev	PsychedelicPalimpsest	psychedelicpalimpsest.github.io
 palmithor.is-a.dev	palmithor	palmithor-is-a-dev.pages.dev
 pam.js.org		pambot.netlify.app
 pamatcher.js.org		pmros.github.io/pamatcher
-pamod.is-a.dev	pamod-madubashana	pamod-madubashana.github.io
+pamod.is-a.dev	pamod-madubashana	pamod-isa.pages.dev
 pan.is-a.dev	Currypan1229	https://github.com/Currypan1229
 panchal-chirag.is-a.dev	panchal-chirag	panchal-chirag.github.io
 panchal-jatin.is-a.dev	panchal-jatin	panchal-jatin.github.io
@@ -19883,6 +20011,7 @@ paras-chheda.is-a.dev	paras9498	216.198.79.1
 paras.is-a.dev	Paras51Kus	Paras51Kus.github.io
 parascodes.is-a.dev	Paras-ydv	portfolio-9jld.netlify.app
 parasmani.is-a.dev	parasmani-dev	parasmani-dev.github.io
+parasraju.is-a.dev	parasraju	parasraju.github.io
 pardhasaradhi-chandana.is-a.dev	pardha-saradhi411	pardha-saradhi411.github.io
 paresh.is-a.dev	pareshlamichhane	pareshlamichhane.github.io
 parham.is-a.dev	Parham125	dev-hosting.parham200.ir
@@ -19982,6 +20111,7 @@ pavanvarma.is-a.dev	varma1221	https://github.com/varma1221
 pavanyadav.is-a.dev	The-Pavan-Yadav	pavan-portfolio-indol.vercel.app
 pavel.is-a.dev	k1ng440	https://iampavel.dev
 pavi.is-a.dev	rekcah-pavi	rekcah-pavi.github.io
+pavios.is-a.dev	pavios1	pavios-site.pages.dev
 pavkhemerak.is-a.dev	khemerak	cname.vercel-dns.com
 pavlo-zhukov.is-a.dev	pahan35	216.198.79.1
 pawan.is-a.dev	pawan67	cname.vercel-dns.com
@@ -20290,6 +20420,7 @@ polar.is-a.dev	polarfreez	polarfreez.github.io
 polars.is-a.dev	pol-ars	pol-ars.github.io
 poldek.is-a.dev	poldekdev	poldek.one.pl
 polen.js.org		the-guild-org.github.io/polen
+polina.is-a.dev	linathebestt	linathebestt.github.io
 polinkevych.is-a.dev	kalangel	kalangel.github.io
 polished.js.org		styled-components.github.io/polished
 polix.js.org		polix.netlify.app
@@ -20313,6 +20444,7 @@ popalay.is-a.dev	popalay	popalay.com
 popcorn-api.js.org		nirewen.github.io/popcorn-api
 poppy.is-a.dev	ignpoppyseed	ignpoppyseed.github.io
 popup.js.org		simondmc.github.io/popup-site
+porashona.mamunhossen.is-a.dev	mamun-q	https://porashona-edu.blogspot.com
 port443.is-a.dev	MaseDev33	https://n53os.is-a.dev
 port8080.is-a.dev	MaseDev33	https://n53os.is-a.dev
 portafolio-web.js.org		velazquezadrian.github.io/Portafolio-web
@@ -20443,6 +20575,7 @@ prapan.is-a.dev	prapanbiswas	185.199.108.153,185.199.109.153,185.199.110.153,185
 prasad.is-a.dev	prasad89	prasad89.github.io
 prasadkambale.is-a.dev	engeeinfo	engeeinfo.github.io
 prasadkapile.is-a.dev	prasadk-06	cname.vercel-dns.com
+prasannapatil.is-a.dev	PRASANNA5-x	216.198.79.1
 prasant.is-a.dev	prashant48653c	75.2.60.5
 prasetyobintang.is-a.dev	retinoladapelene	216.198.79.1
 prash.is-a.dev	prash240303	216.198.79.1
@@ -20751,6 +20884,7 @@ pyxeler-space.is-a.dev	pyxeled-dev	https://pyxel.is-a.dev/?from=pyxeler-space
 pyxeler.is-a.dev	pyxeled-dev	https://pyxel.is-a.dev/?from=pyxeler
 pyxweb.is-a.dev	pyxeled-dev	https://pyxel.is-a.dev/?from=pyxweb
 pyyupsk.is-a.dev	pyyupsk	personal-website-4xb.pages.dev
+pzfeng.is-a.dev	pzfeng5	https://github.com/pzfeng5
 q.ho.is-a.dev	hiJiwho	tqim.web.app
 q.is-a.dev	hanlin-luo	cname.vercel-dns.com
 q.p.o.n.m.l.k.j.i.h.g.f.e.d.c.b.a.is-a.dev	FufuUwU	https://bwah.dev
@@ -20837,6 +20971,7 @@ qwertyu.is-a.dev	fvcified	216.198.79.1
 qwq-dev.is-a.dev	QwQ-dev	e5qvzf9h.luvipcdn.cn
 qwqdev.is-a.dev	QwQ-dev	e5qvzf9h.luvipcdn.cn
 qxb3.is-a.dev	qxb3	75.2.60.5
+r.contact.djaouad.is-a.dev	djoudad292	contact-djaouad-is-a-dev.r.brand.brevosend.com
 r.em.saqin.is-a.dev	SaqinNoor	em-saqin-is-a-dev.r.brand.brevosend.com
 r.is-a.dev	Razuuu	razuuu.de
 r.js.org		r-js.github.io
@@ -20918,7 +21053,7 @@ raffi.is-a.dev	Wallens11	cname.vercel-dns.com
 rafi.is-a.dev	MdRaf1	185.199.108.153,185.199.109.153,185.199.110.153,185.199.111.153
 rafiekunsimp.is-a.dev	rafiekunsimp	216.198.79.1
 rafif.is-a.dev	loremipsumm	cname.vercel-dns.com
-rafiputra.is-a.dev	iwaklele45	2001:470:36:8bb::129
+rafiputra.is-a.dev	iwaklele45	143.20.199.50
 rafli.is-a.dev	appyx123	cname.vercel-dns.com
 rafoux.is-not-a.dev	rafouxenclio@gmail.com	cname.github.com
 rafsan.is-a.dev	htrafsan	htrafsan.github.io
@@ -20928,6 +21063,7 @@ raghavjha.is-a.dev	jharaghav32	216.198.79.1
 raghavkorde.is-a.dev	raghavkorde	web-resume-b8p.pages.dev
 raghavnotfound.is-a.dev	RaghavNotFound	216.198.79.1
 raghu.is-a.dev	raghu-8	76.76.21.21
+raghul.is-a.dev	Raghul-1908	ragdev.dpdns.org
 raghulraja.is-a.dev	raghul692	216.198.79.1
 ragoon.is-a.dev	ragoon99	216.198.79.1
 ragulsurya.is-a.dev	ragulsuryas	ragulsuryas.github.io
@@ -20950,6 +21086,7 @@ rahul-rabari.is-a.dev	rahul-rabari	rahul-rabari.github.io
 rahul-raj.is-a.dev	rahulrakshi3-netizen	216.198.79.1
 rahul.is-a.dev	usrahul1	216.24.57.1
 rahul.js.org		rahulsukla.github.io/rahul
+rahul01.is-a.dev	raahu1l	rahul-portfolio-snowy-two.vercel.app
 rahulagarwal.is-a.dev	rahul4172	216.198.79.1
 rahulb.is-a.dev	rahuleng	216.198.79.1
 rahulbokade.is-a.dev	AceofStades	portfolio-aaj.pages.dev
@@ -21003,6 +21140,7 @@ rajatpandey.is-a.dev	Eclipse27	cname.vercel-dns.com
 rajatsurana.is-a.dev	rajatsurana19	216.198.79.1
 rajchavan.is-a.dev	webdev-raj	216.198.79.1
 rajdeep.is-a.dev	rajdeep564	216.198.79.1
+rajdeep616.is-a.dev	c0d3k0ng	c0d3k0ng.github.io
 rajeev.is-a.dev	rajeevkondapalli	216.198.79.1
 rajeevdewangan.is-a.dev	rajeevDewangan	my-portfolio-7po.pages.dev
 rajeshbakshi.is-a.dev	rajeshbakshi24	216.198.79.1,64.29.17.1
@@ -21127,7 +21265,7 @@ rasti.js.org		8tentaculos.github.io/rasti
 ratan.is-a.dev	RatanRavichandran	ratanravichandran.github.io
 rate-limiter-api.js.org		abhisekp.github.io/rate-limiter-api
 rathee.is-a.dev	abhinavrathee	rathee.vercel.app
-rathodram.is-a.dev	rathod-ramraj	d4a24c776ae38b31.vercel-dns-017.com
+rathodram.is-a.dev	rathod-ramraj	rathodramraj.pages.dev
 rathodumesh.is-a.dev	UMESHRATHOD16	216.198.79.1
 ratmail4080.is-a.dev	magmashice	
 rato.is-a.dev	ratao21936	ratao21936.github.io
@@ -21293,6 +21431,7 @@ realzzy.is-a.dev	then77	https://realzzy.my.id
 reask.js.org		mcsh.github.io/reask
 reassign.js.org		hasharray.github.io/reassign.js
 reaver.is-a.dev	playreaver	75.2.60.5
+reayou.is-a.dev	jerrydontlikeyou	edge.go.altare.global
 rebase.js.org		js-rebase.github.io/rebase
 rebatov.js.org		rebatov.github.io
 rebecca.is-a.dev	rebeccaKil	cname.vercel-dns.com
@@ -21377,6 +21516,7 @@ regulasi.localplayer.dev	regulasibapenda.subang@gmail.com
 rehan.is-a.dev	RehanPlayz	rehan-bce.pages.dev
 rehanaf.is-a.dev	rehanaf	rehanaf.github.io
 rehanilyastech.is-a.dev	rehanilyas20196-design	portfoliowebsite-six-chi.vercel.app
+rehankhan.is-a.dev	IRehanKhanI	216.198.79.1
 rehann.is-a.dev	rehandal	216.198.79.1,64.29.17.1
 rehmanali.is-a.dev	touqeer55	simple-portfolio-rra.netlify.app
 rei.is-a.dev	onasoidwqe	tranquil-blini-8cc84b.netlify.app
@@ -21397,7 +21537,7 @@ reka.js.org		cname.vercel-dns.com
 rekit.js.org		supnate.github.io/rekit
 relate.js.org		jakelazaroff.github.io/relate
 relaunch.js.org		pd4d10.github.io/relaunch
-relax.is-a.dev	Relaxbotp	relaxbotp.github.io
+relax.is-a.dev	Relaxsin	relaxsin.github.io
 relay.zaorinu.is-a.dev	zaorinu	
 release-hub.js.org		teneplaysofficial.github.io/release-hub
 relentlesszombies.rexo.is-a.dev	TheRealRexo	https://officialrelentlesszombies.dpdns.org/
@@ -21421,6 +21561,7 @@ render.skyler.is-a.dev	Adem-ARFAOUI	personal-portfolio-website-hzcs.onrender.com
 render.ulwazi.is-a.dev	UlwaziM	umapukatadotcoza.onrender.com
 rendra.is-a.dev	rendrazuriansyah	216.198.79.1
 rendzzx.is-a.dev	rendzzx	cname.vercel-dns.com
+rene9ate.is-a.dev	rene9ate	rene9ate.github.io
 renewsoton.is-cool.dev	167791450+harilaosk@users.noreply.github.com	45.55.72.95
 rengular.js.org		chigix.github.io/rengular
 renomerx.is-a.dev	renomerx	75.2.60.5
@@ -22172,6 +22313,7 @@ safalski.is-a.dev	happilli	216.198.79.1
 safayet.is-a.dev	safayet35	safayet-dev.vercel.app
 safe.js.org		hiren2001.github.io/SafeJS
 saferchoice.is-a.dev	89ph88o8gf	75.2.60.5
+safideveloper.is-a.dev	janhizbullah98-art	janhizbullah98-art.github.io
 safin.is-a.dev	safin-sys	216.198.79.1
 safone.is-a-fullstack.dev	asmsafone@gmail.com	safone.pages.dev
 safone.is-a.dev	AsmSafone	safone.pages.dev
@@ -22564,6 +22706,7 @@ satyamark.js.org		cname.vercel-dns.com
 satyambhagat.is-a.dev	satyam2006-cmd	216.198.79.1
 satyamjha.is-a.dev	dev-satyamjha	dev-satyamjha.github.io
 satyamkr.is-a.dev	satya-no17	satya-no17.github.io
+satyavamsi.is-a.dev	satyavamsi0405	satyavamsi.pages.dev
 satyoday.is-a.dev	satyodaysharma	216.198.79.1
 saud.is-a.dev	greyart93	216.198.79.1
 saudebecker.is-a.dev	DaniloBecker	danilobecker.github.io
@@ -22591,6 +22734,7 @@ saurabhsharma.is-a.dev	Code-with-saurabh	75.2.60.5
 saurav-sanjay.is-a.dev	resourcesatresource	resourcesatresource.github.io
 sauravpanda.is-a.dev	dearlipu	dearlipu.github.io
 sauravsinha.is-a.dev	saurav-sinha-3141	cname.vercel-dns.com
+sauravverse.is-a.dev	sauravverse1-ship-it	sauravwebsitedesigner.netlify.app
 sauraxt.is-a.dev	saurabhstudent990-a11y	sauraxt.netlify.app
 sauron.is-a.dev	mubashirr101	mubashirr101.github.io
 sautify-mail.is-cool.dev	kenliz1738@gmail.com	
@@ -22737,6 +22881,7 @@ secureconvertph.is-local.org	secureconvertph@gmail.com	52.76.250.180
 securesandbox.is-a.dev	CrowleyCrowd	
 securitool.js.org		replikantek.github.io/security-toolbox
 security-list.js.org		lissy93.github.io/personal-security-checklist
+security-zjt.is-a.dev	security-zjt	https://www.cnblogs.com/security-guard
 securityforge.is-a.dev	r3so1ve	r3so1ve.github.io
 sed.js.org		42ua.github.io/sed
 sedra.is-a.dev	JessiJC44	75.2.60.5
@@ -22989,6 +23134,7 @@ shahjada.is-a.dev	shahjada0	31.186.83.254
 shahjalal.is-a.dev	m-shahjalal	216.198.79.1
 shahjalalsifat.is-a.dev	ShahjalalSifat	216.198.79.1
 shahjenish.is-a.dev	shahjenish	shahjenish.github.io
+shahran.is-a.dev	shahranpro	shahranpro.github.io
 shahreyar.is-a.dev	Shahreyar46	shahreyar46.github.io
 shahriar.is-a.dev	shahriaralam465	shahriaralam465.github.io
 shahrul.is-a.dev	Mimooo00	my-website-gules-zeta-74.vercel.app
@@ -23017,6 +23163,7 @@ shamimrobin.is-a.dev	shamimahmedrobin	216.198.79.1
 shamit.is-a.dev	iamshamit	portfolio-react-qpv8.onrender.com
 shamith.is-a.dev	cheerlashamith	shamith-portfolio.netlify.app
 shamiulla.is-a.dev	Sham4u2	Sham4u2.github.io
+shamshad28.is-a.dev	shamshad28	cname.vercel-dns.com
 shan.is-a.dev	Adwaith-Shan-Pk	
 shandler.js.org		hosting.gitbook.io
 shane.is-a.dev	onlyPureYogurt	onlypureyogurt.github.io
@@ -23089,6 +23236,7 @@ shaurya.is-a.dev	shauryagupta3	shauryagupta3.github.io
 shauryabhatt.is-a.dev	PLAYER-333	216.198.79.1
 shauryagupta.is-a.dev	codebyShaurya	codebyShaurya.github.io
 shauryasingh.is-a.dev	Splayer0	splayer0.github.io
+shauryatiwari.is-a.dev	shaurya-tiwari	216.198.79.1
 shawn.is-a.dev	shawnmarck	https://github.com/shawnmarck
 shawon.is-a.dev	sharf-shawon	https://shawon.me
 shayan-sami.is-a.dev	shayanbhatti0002-crypto	216.198.79.1
@@ -23235,6 +23383,7 @@ shresth.is-a.dev	shhresth	shhresth.github.io
 shresthaoshan.is-a.dev	shresthaoshan	216.198.79.1
 shrey-saraswat.is-a.dev	shreysaraswatweb	216.198.79.1
 shrey.is-a.dev	shreyzeous21	https://shreysadhukhan-portfolio.vercel.app/
+shreya-bhat.is-a.dev	shreyabhat75	216.198.79.1
 shreya-roy.is-a.dev	shreya-roy1	cname.vercel-dns.com
 shreya.is-a.dev	techieshreya	216.198.79.1
 shreyaa.is-a.dev	CosmicShreyaa	cosmicshreyaa.github.io
@@ -23369,6 +23518,7 @@ sig1._domainkey.linuslz.is-a.dev	linuslz	sig1.dkim.linuslz.is-a.dev.at.icloudmai
 sig1._domainkey.orient.is-a.dev	ItIsI-Orient	sig1.dkim.orient.is-a.dev.at.icloudmailadmin.com
 sig1._domainkey.randy.is-a.dev	nr0225	sig1.dkim.randy.is-a.dev.at.icloudmailadmin.com
 sig1._domainkey.sure.is-cool.dev	jbhv12@gmail.com	sig1.dkim.sure.is-cool.dev.at.icloudmailadmin.com
+sight.is-a.dev	fadedsight	https://sight.inbox-sight.chatgpt.site/
 sights.js.org		sfxrescue.github.io/sights
 sigma.is-a.dev	iam-sigma	sigmadev.pages.dev
 sigmacat.is-a.dev	SigmaCat01	sigmacat.pages.dev
@@ -23552,6 +23702,7 @@ slk.is-a.dev	slkzgm	slkz.dev
 slomz.is-a.dev	slomz-z	slomz-z.github.io
 slothic.yocrrz.is-a.dev	YOCRRZ224	YOCRRZ224.github.io
 slovaks.is-a.dev	slovakians	slovakians.github.io
+slowdays.is-a.dev	ethenxuy	ethenxuy.github.io
 slxca.is-not-a.dev	contact@slxca.com	slxca.com
 sly.is-a.dev	SlyBouhafs	164.92.183.234
 slyde.js.org		tygo-van-den-hurk.github.io/Slyde
@@ -23656,6 +23807,7 @@ soham-das.is-a.dev	theDevSoham	216.198.79.1
 soham.is-a.dev	sohamdoescode	sohamdoescode.github.io
 sohamdalvi.is-a.dev	ind-soham	ind-soham.github.io
 sohamj.is-a.dev	AlbatrossC	albatrossc.github.io
+sohampingat.is-a.dev	sohampingat	216.198.79.1
 sohamtilekar.is-a.dev	SohamTilekar	sohamtilekar.github.io
 sohil876.is-a.dev	Sohil876	sohil876.github.io
 sohitguru.is-a.dev	SohitGuru	sohitguru.github.io
@@ -23851,6 +24003,7 @@ spud.js.org		nikop100.github.io/spud
 sputnick567.is-a.dev	sputnick567	sputnick567.github.io
 spx.js.org		spxjs.netlify.app
 spydea.is-a.dev	spydea	https://spydea.blogspot.com
+spyder122.is-a.dev	Spyder122	spyder122.github.io
 spyrisk.is-a.dev	SpauriRosso	https://spyrisk.fr
 spyter.js.org		cname.vercel-dns.com
 sq.is-a.dev	SquareScreamYT	squarescreamyt.github.io
@@ -24291,12 +24444,13 @@ suryaansh.is-a.dev	suryaanshah	suryaanshah.github.io
 suryaaprakassh.is-a.dev	suryaaprakassh	216.24.57.1
 suryajith.is-a.dev	suryajith	suryajith.github.io
 suryakant.is-a.dev	Tsurya06	tsurya06.github.io
+suryakumarm.is-a.dev	MSuryakumar4550	216.198.79.1
 suryamothukuri.is-a.dev	suryamothukuri	suryamothukuri.github.io
 suryansh-suman.is-a.dev	Sugam1812	sugam1812.github.io
 suryansh-thakur.is-a.dev	beingcrazyasalways	beingcrazyasalways.github.io
 suryansh.is-a.dev	iamsuryanshxd	https://github.com/iamsuryanshxd
 suryanshthakur.is-a.dev	beingcrazyasalways	beingcrazyasalways.github.io
-suryanshu-das.is-a.dev	TheLordNix	d3gq3l80kfkcvz.cloudfront.net
+suryanshu-das.is-a.dev	TheLordNix	d2g7ekwx0hzmtm.cloudfront.net
 suryasiddamurthi.is-a.dev	Roadmast	roadmast.github.io
 susee.js.org		cname.vercel-dns.com
 sush.is-a.dev	moysush	216.198.79.1
@@ -24609,6 +24763,7 @@ tasory.is-a.dev	tasory	tasory.github.io
 tatonaranjo.is-a.dev	TatoNaranjo	75.2.60.5
 tatpow.is-a.dev	tatpow	tatpow.github.io
 tatsu.is-a.dev	tatsu-t	profile.tatsut.jp
+tatyana-karpenko.is-a.dev	TatyanaDev	tatyanadev-code-snippets.netlify.app
 tau.is-a.dev	gabpnunes	216.198.79.1
 tauber.js.org		ranjithrd.github.io/tauber
 taufik-nurrohman.js.org		taufik-nurrohman.github.io
@@ -25271,6 +25426,7 @@ tudor.is-cool.dev	percect@proton.me	percect.xyz
 tuff.is-a.dev	cirsius	103.214.71.138
 tuffgit21.is-a.dev	tuffgit21	tuffgit21.github.io
 tugnt.is-a.dev	tugnt	138.2.6.44
+tuhin.is-a.dev	Tuhin-SnapD	75.2.60.5
 tui-nuxt.js.org		hosting.gitbook.com
 tujo.is-cool.dev	https://github.com/its-tujo/	
 tuki.js.org		tukijs.github.io/tuki
@@ -25369,6 +25525,7 @@ u.is-a.dev	ImShyMike	https://shymike.is-a.dev
 u.t.s.r.q.p.o.n.m.l.k.j.i.h.g.f.e.d.c.b.a.is-a.dev	FufuUwU	https://bwah.dev
 u.x.is-a.dev	gameroman	https://userscripts.rman.dev/
 u2tt.is-a.dev	u2tt	u2tt.github.io
+ua-auto-config.lyh.is-a.dev	minhhi3n	mail.lyh.is-a.dev
 ua-generator.js.org		dropoutlab-dev.github.io/user-agents-generator
 uadhran.is-a.dev	Metalrex0926	metalrex0926.github.io
 ual.is-a.dev	umalanyali	umalanyali.github.io
@@ -25379,6 +25536,7 @@ ubedubz.is-local.org	university-of-belize
 ubereats.js.org		korobaka.github.io/ubereats.js
 ubermensch.is-a.dev	AnnNaserNabil	agentsatwork.github.io
 ubermensch.is-cool.dev	ann.n.nabil@gmail.com	mlgum.github.io
+ubesh.is-a.dev	UbeshKhan	ubeshkhan.github.io
 ubol-filter.maxlhy0424.is-a.dev	MaxLHy0424	cname-china.vercel-dns.com
 ucc.is-a.dev	yifyangvan	is-a-dev.ucc.edu.eu.org
 uchewealth.is-a.dev	uche-wealth	216.198.79.1
@@ -25636,8 +25794,10 @@ v0.is-a.dev	YoruAkio	vo-kio.pages.dev
 v0x5l3b.is-a.dev	V0X5L3B	V0X5L3B.github.io
 v1-ed25519-20260914._domainkey.yusuufmm.is-a.dev	yusuuf-mm	
 v1-ed25519-20261028._domainkey.nishith.is-a.dev	nishithsai00	
+v1-ed25519-20261223._domainkey.lyh.is-a.dev	minhhi3n	
 v1-rsa-20260914._domainkey.yusuufmm.is-a.dev	yusuuf-mm	
 v1-rsa-20261028._domainkey.nishith.is-a.dev	nishithsai00	
+v1-rsa-20261223._domainkey.lyh.is-a.dev	minhhi3n	
 v1.caleb.is-a.dev	calebephrem	calev1.pages.dev
 v1.neon.is-a.dev	GoodBoyNeon	goodboyneon.github.io
 v1nay.is-a.dev	vinay-ghate	vinay-ghate.github.io
@@ -26047,6 +26207,7 @@ vivekthakur.is-a.dev	vivek-thakur-analyst	portfolio-yw2f.onrender.com
 vivensor.is-a.dev	viPedi	https://github.com/viPedi
 vividrue.is-a.dev	VividRue	ghs.googlehosted.com
 viyanmanokaran.is-a.dev	Viyangit	216.198.79.1
+vizmusic.haz33mn.is-a.dev	vojak48956-glitch	https://haz33mn.is-a.dev/vizmusic/
 viznij-roman.is-a.dev	roman-viz	216.198.79.1
 vj.is-a.dev	vjsamanthapudi	vjsamanthapudi.github.io
 vk-x.js.org		vk-x.github.io
@@ -26363,6 +26524,7 @@ wen.is-a.dev	wen0x0	wen0x0.github.io
 wency.is-a.dev	wency01x	wency01x.github.io
 wenxigoh.is-a.dev	wenxigoh	wenxigoh.github.io
 wepl.js.org		obnoxiousnerd.github.io/wepl-website
+wernerromling.is-a.dev	Werner1201	werner1201.github.io
 wes.is-a.dev	westhecool	wesley-is-a-dev.pages.dev
 wes.is-cool.dev	wesley@westhedev.xyz	wesley-is-cool-dev.pages.dev
 wesley.is-a.dev	westhecool	wesley-is-a-dev.pages.dev
@@ -26421,7 +26583,7 @@ wiki.moe.is-a.dev	MohammadDaleen	eafa822b9bdaff2c.vercel-dns-017.com
 wiki.poldek.is-a.dev	poldekdev	wiki.poldek.one.pl
 wikidata-elements.js.org		lisongx.github.io/wikidata-elements
 wikii.js.org		xamyl.github.io/Wikii
-wil.is-a.dev	nadliw45	https://wil-dev.pages.dev
+wil.is-a.dev	nadliw45	wil-dev.pages.dev
 wildchamo.is-a.dev	wildchamo	wildchamo.github.io
 wildfire.js.org		cheng-kang.github.io/wildfire
 wilfierd.is-a.dev	wilfierd	wilfierd.github.io
@@ -26614,6 +26776,7 @@ www.arpit.is-a.dev	ARPITSONI6266	arpitsoni-portfolio.netlify.app
 www.artsynaman.is-a.dev	18statues-byte	36c633e86f0a836e.vercel-dns-017.com
 www.aryanchaudhary.is-a.dev	aryannov25	aryannov25.netlify.app
 www.ashutoshtiwari.is-a.dev	ashutoshdm1	052616deabdfb5c1.vercel-dns-017.com
+www.ashwin-s-nambiar.is-a.dev	ashwin-s-nambiar	4a5b35cf8ffa54dc.vercel-dns-017.com
 www.asjad.is-a.dev	a4axjd	c0f66a4036462a41.vercel-dns-017.com
 www.asjad.is-cool.dev	noorasjad3@gmail.com	c0f66a4036462a41.vercel-dns-017.com
 www.atrv.is-a.dev	MrValmeeki	atharv-babu.netlify.app
@@ -26624,6 +26787,7 @@ www.axtillar.is-a.dev	Axtillar	axtillar.netlify.app
 www.ayaan.is-a.dev	ayaandh	https://ayaan.is-a.dev
 www.ayaskant007.is-a.dev	ayaskant007	portfolio-007a.netlify.app
 www.ayushkumar.is-a.dev	AyushxpnOtic	ayushkumar123.netlify.app
+www.balaharish.is-a.dev	balax-24	balaharish.netlify.app
 www.bar.is-a.dev	adeak-bar25	barisme.netlify.app
 www.barbu-george.is-a.dev	barbugeorgedev	barbu-george-is-a-dev.netlify.app
 www.bashir.is-a.dev	bashirbobboi	76548aea143e5860.vercel-dns-017.com
@@ -26766,6 +26930,7 @@ www.joe50097.is-a.dev	Joe50097	joe50097.netlify.app
 www.johannapanganuron.is-a.dev	johanna-panganuron	johannapanganuron.netlify.app
 www.john-vincent.is-a.dev	Miser-A	john-vincent.netlify.app
 www.johnroylapida.is-a.dev	SnoopyCodeX	cb9da2073aa7ac88.vercel-dns-017.com
+www.joostlean.is-a.dev	JoostLean	85.155.176.87
 www.josegraterol.is-a.dev	JStarWave84	josegraterol.netlify.app
 www.josias.is-a.dev	JosiasAz	6a6ef6fca7b6efbd.vercel-dns-017.com
 www.jpcc.is-a.dev	JpCobraC	3ad8bf47972a848d.vercel-dns-017.com
@@ -26774,10 +26939,13 @@ www.jumanji.is-a.dev	heyjumanji	2dff22a09316af0e.vercel-dns-017.com
 www.justdeveloper.is-a.dev	justdevw	https://justdeveloper.is-a.dev/
 www.juststudio.is-a.dev	justdevw	https://juststudio.is-a.dev/
 www.jyndrpatel.is-a.dev	Jyndr	cname.vercel-dns.com
+www.k00ky.is-a.dev	k00kyBoss	k00ky.netlify.app
 www.kahezra.is-a.dev	kahezra	kahezra.is-a.dev
 www.kamranheyderli.is-a.dev	kamranheyderli	kamranheyderli.netlify.app
 www.karan-pingulkar.is-a.dev	karan22pingulkar	karan22pingulkar.github.io
+www.karlroque.is-a.dev	Drinergy	karlroque.netlify.app
 www.karthikeyans.is-a.dev	karthikeyans05	27952e94e469e564.vercel-dns-017.com
+www.kashif.is-a.dev	kashifahmed-dev	3c0202d58dd3aff1.vercel-dns-017.com
 www.kashishrastogi.is-a.dev	kashishrastogii-hub	kashishrastogi.netlify.app
 www.kasi.is-a.dev	KasiDEVX	kasi-portfolio.netlify.app
 www.katrate.is-a.dev	katrate	d8acc86122a0d1af.vercel-dns-017.com
@@ -26815,6 +26983,7 @@ www.luan.is-a.dev	luaaanrgh	tourmaline-scone-c7c0de.netlify.app
 www.lucas-avendano.is-a.dev	LucasAven	lucas-avendano.netlify.app
 www.lucaslong.is-a.dev	lucaslong2k	https://lucaslong.is-a.dev
 www.luisapr1.is-a.dev	LuisAPR1	luisapr1.netlify.app
+www.lyh.is-a.dev	minhhi3n	lyh.is-a.dev
 www.m5lb.is-a.dev	iM5LB	m5lb.netlify.app
 www.mahadhassan.is-a.dev	mahadhassanshire-svg	mahadhassanportfolio.netlify.app
 www.mahamsultana.is-a.dev	mahamsultana	6e7cfbb7add575b6.vercel-dns-017.com
@@ -26825,6 +26994,7 @@ www.malvin.is-a.dev	Malvin555	malvilo.netlify.app
 www.mamun.is-a.dev	Cyberrvault	mamunvault.netlify.app
 www.manaal.is-a.dev	Sus69	2c32ada0fe20329e.vercel-dns-017.com
 www.manavbidlan.is-a.dev	Manav-bidlan	manav-bidlan.netlify.app
+www.manikantaraavi.is-a.dev	manikantaraavi	manikantaraavi.netlify.app
 www.manish-bhaktisagar.is-a.dev	Manish881-hub	31e0a99756dec114.vercel-dns-017.com
 www.mannpatel.is-a.dev	HeatBlastee	c24d7df6c9ae5a08.vercel-dns-017.com
 www.marc-d.is-a.dev	MarcD25	marcd25-portfolio.netlify.app
@@ -27033,6 +27203,7 @@ www.subhu.is-a.dev	Subhuism	https://subhu.is-a.dev
 www.sudip.is-a.dev	imsudipcreator	cname.vercel-dns.com
 www.sushantkadam.is-a.dev	sushant66	sushantkadam.netlify.app
 www.sushil.is-a.dev	SushilChandaragi	sushilchandaragi.netlify.app
+www.susnatoww.is-a.dev	proghead00	susnatoww.netlify.app
 www.syedmukheeth.is-a.dev	syedmukheeth	7098beaab2ee47d6.vercel-dns-017.com
 www.syncwithraj.is-a.dev	SyncWithRaj	91799c78f5cb6511.vercel-dns-017.com
 www.tanuj-nagpal.is-a.dev	tanuj101	tanuj101.netlify.app
@@ -27053,6 +27224,7 @@ www.todo.alvin.is-a.dev	alvinsjoy	76.76.21.21
 www.trantienhunggg.is-a.dev	trantienhunggg	b94f8e93a18e1d87.vercel-dns-017.com
 www.treasure-hunt.mishrashardendu22.is-a.dev	MishraShardendu22	3b6a8eded14857be.vercel-dns-017.com
 www.ttkt.is-a.dev	bteamapp	ghs.google.com
+www.tuhin.is-a.dev	Tuhin-SnapD	tuhinc.netlify.app
 www.udayan.is-a.dev	networkerman	babc9c6f10580dcd.vercel-dns-017.com
 www.umutcagand.is-a.dev	c8dhjp4tyv-bit	7aed4b14d1363fc3.vercel-dns-017.com
 www.unfair-kor.is-a.dev	unfair-kor	unfair-kor.netlify.app
@@ -27249,6 +27421,7 @@ xtype.js.org		lucono.github.io/xtypejs
 xuanji.is-a.dev	sonhany	https://sonhany.github.io/portfolio/
 xuanxiang.is-a.dev	ColmanWang	216.198.79.1
 xuefeng.is-a.dev	w-xuefeng	w-xuefeng.github.io
+xueqiu520.is-a.dev	Hua52-wq	
 xusanboyman.is-a.dev	xusanboyman2008	xusanboyman2008.github.io
 xvannn07.is-a.dev	Xvannn07	216.198.79.1
 xvkzl.is-a.dev	xvkzl	xvkzl.github.io
@@ -27262,6 +27435,7 @@ xyr.is-a.dev	rxisadev	profolio-zsft.onrender.com
 xyrus.is-a.dev	Xyrusaur	xyrusaur.github.io
 xyz.is-a.dev	ctrlaltspace	https://ctrlaltspace.is-a.dev
 xzvibes.is-amaz.ing		
+xzy66018.is-a.dev	xzy66017	xzy66017.github.io
 y.is-a-fullstack.dev	yzeed112009@hotmail.com	yazeed.works
 y.is-a.dev	yunexiz	
 y.x.w.v.u.t.s.r.q.p.o.n.m.l.k.j.i.h.g.f.e.d.c.b.a.is-a.dev	FufuUwU	https://bwah.dev
@@ -27507,6 +27681,7 @@ yozora.js.org		theabmmohi.github.io/yozora.docs
 yp.shockbs.is-a.dev	shockbs	
 ypratham.is-a.dev	ypratham	ypratham.github.io
 yrrahevents.acronical.is-a.dev	AcronicalYT	yrrahevents.pages.dev
+ys12ut.is-a.dev	ys12ut	ys12ut.github.io
 ysb.is-a.dev	Yashrajsingh2001	yashrajsingh2001.github.io
 ysfchn.is-a.dev	ysfchn	https://ysfchn.com
 ysh.is-a.dev	yashghogre	216.198.79.1
@@ -27675,6 +27850,7 @@ zc928635071._domainkey.donprueba.is-a.dev	zahirbombap-hub
 zday.is-a.dev	Zday00	zday00.github.io
 zdewantoro.is-a.dev	zdewantoro	https://zdewantoro.notion.site/Zahran-s-Portfolio-313fc8c0b4b5485886718bda4ae8ab96
 zeaxey.is-a.dev	Pixel556	pixel556.github.io
+zebso.is-a.dev	zebso	216.198.79.1
 zecca.is-a.dev	zeccacpp	cname.vercel-dns.com
 zectox.is-a.dev	ZecTox	216.198.79.1
 zed.is-a.dev	Nathan-ZED	147.93.54.88
@@ -27697,6 +27873,7 @@ zen.is-a.dev	zen-geohub	216.198.79.1
 zen.js.org		tomelam.github.io/zen
 zendai.is-not-a.dev		zendaiowl.github.io
 zendr.is-a.dev	Haniel17	cname.vercel-dns.com
+zendu.is-a.dev	notzendu	https://zendu.pages.dev
 zenithauth.is-a.dev	ankushstake6-afk	zenithauth.web.app
 zenithcoder.localplayer.dev	blankhut@gmail.com	193.176.28.106
 zenitsu.is-a.dev	zurai02	https://zurai02.is-a.dev
@@ -27757,12 +27934,13 @@ zhy.is-a.dev	zhy-idk	216.198.79.1
 zhyllanfyllah.is-a.dev	Jirankun	Jirankun.github.io
 zia-bot.is-a.dev	Ayan-cyber134	zia-bot.netlify.app
 zia-bot.is-local.org	ayanatiq33@gmail.com	zia-bot.netlify.app
+ziad.is-a.dev	ziademad02153	216.198.79.1
 ziadyahya.is-a.dev	ziaddotdev	ziaddotdev.github.io
 zick.is-a.dev	LucasZick	144.22.193.227
 zidane.is-a.dev	z33iadne	https://zidane-portfolio.zidane33.workers.dev/
 zidanepages.is-a.dev	sahrulzidane	54.151.224.172
 zidanify.is-a.dev	zidanify	zidanify.github.io
-zieptung.is-a.dev	zieptung	75.2.60.5
+zieptung.is-a.dev	zieptung	zieptung.github.io
 ziggystarprogrammer.is-a.dev	ZiggyStarProgrammer	ziggystarprogrammer.github.io
 zignis.js.org		zhike-team.github.io/zignis
 zigzag.js.org		cname.vercel-dns.com
@@ -27880,6 +28058,9 @@ zmail._domainkey.pixillium.is-cool.dev	pixillium.official@gmail.com
 zmail._domainkey.prathameshpatil.is-a.dev	prathamesh-patil-5090	
 zmail._domainkey.prathampatil.is-a.dev	prathamesh-patil-5090	
 zmail._domainkey.pratz.is-a.dev	prathamesh-patil-5090	
+zmail._domainkey.pratzconnect.is-a.dev	prathamesh-patil-5090	
+zmail._domainkey.pratzglobal.is-a.dev	prathamesh-patil-5090	
+zmail._domainkey.pratzintl.is-a.dev	prathamesh-patil-5090	
 zmail._domainkey.prayogo.is-a.dev	riotrip	
 zmail._domainkey.pritam.is-a.dev	ImDarkShadow	
 zmail._domainkey.priyanshu.is-a.dev	Priyansxu	
