@@ -6749,7 +6749,6 @@ fsck.ro
 fshaw.net
 fskamnik.si
 fsounr.ru
-fsp.pe
 fspago.com
 fspagos.com
 fsphogar.com
@@ -9970,6 +9969,7 @@ komistroy11.ru
 komm.is
 kommtnoch.com
 kommtnoch.org
+kommunar.info
 komodojantan.com
 komor.bid
 kompaniet.nu
@@ -13812,6 +13812,7 @@ pepr.org
 pepyit.com
 per-head-price.com
 perazoloseguros.com.ar
+perceptionnext.xyz
 perdelta.com
 pereiradiaz.com.ar
 perekopsky.com
@@ -18139,7 +18140,6 @@ thegleasons.net
 thegleasons.org
 thegoatbot.com
 thegoptaxplan.com
-theguitardepot.com
 thehabegers.com
 theharrispad.com
 thehiddenpineapple.com
